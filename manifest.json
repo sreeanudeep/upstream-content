@@ -64,6 +64,14 @@
    "bytes": 244726,
    "sha256": "fcf2465c33a60362670eba63129d369f23391613712e8b5ab563a697ac18aa35",
    "publishedAt": "2026-11-14"
+  },
+  {
+   "id": "2026-w47",
+   "path": "packs/2026-w47.json",
+   "count": 200,
+   "bytes": 271229,
+   "sha256": "d4c168c71304bbf66a23176494f7d25f13f8e036e033a70db576f8c2e840ad2a",
+   "publishedAt": "2026-11-21"
   }
  ],
  "journeys": [
@@ -147,6 +155,15 @@
    "bytes": 9067,
    "sha256": "b9f6723eba08502bd2ba724e34b62d383498ec3dd5fcb4f0491c48545730fb49",
    "publishedAt": "2026-11-14"
+  },
+  {
+   "id": "j-2026-w47-winter-outage-ready",
+   "path": "journeys/j-2026-w47-winter-outage-ready.json",
+   "title": "Get your home through a multi-day winter outage",
+   "steps": 6,
+   "bytes": 8706,
+   "sha256": "7c699dd22c3b36e6d474d16ac245ce2a26f60577d7f23797f3db35c6f643bda0",
+   "publishedAt": "2026-11-21"
   }
  ]
 }

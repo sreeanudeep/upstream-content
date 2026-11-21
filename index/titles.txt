@@ -1418,3 +1418,203 @@ mind | You may learn what you value by watching what you do | Self-perception th
 world | Roman roads were built in layers with ditches for water | Roman road | history,engineering,trade
 life | Make a family media plan together | Family Media Plan (American Academy of Pediatrics, HealthyChildren.org) (American Academy of Pediatrics) | relationships,children,technology
 survival | Swim with a buddy and keep each other in sight | Buddy system | water-safety,beaches,safety
+mind | When a source is wrong on your topic, doubt it on the others | Gell-Mann amnesia effect | biases,thinking,beliefs
+world | Seawater becomes drinkable when pressure forces it backwards through a membrane | Reverse osmosis | science,technology,water
+life | A car costs far more than its sticker price to own | Your Driving Costs (AAA) | money,shopping,decision-making
+survival | Do not fear cracked ribs: push hard on the chest anyway | Hands-Only CPR (American Heart Association) (American Heart Association) | first-aid,cpr
+mind | We judge people by outcomes they did not fully control | Moral luck | ethics,philosophy,biases
+world | A river treaty between India and Pakistan has outlasted three wars | Indus Waters Treaty | geopolitics,water,history
+life | Compare unit prices, since the big package is not always cheaper | Unit price | money,shopping
+survival | After epinephrine, keep them lying down and do not let them stand | Anaphylaxis: First aid (Mayo Clinic) (Mayo Clinic) | first-aid,allergies
+mind | When two options are truly equal, pick one and move on | Buridan's ass | decision-making,philosophy
+world | A 1936 treaty lets Turkey decide which warships enter the Black Sea | Montreux Convention Regarding the Regime of the Straits | geopolitics,history,trade
+life | Last year's top fund is a poor guide to next year's winner | A Random Walk Down Wall Street (Burton G. Malkiel) | money,investing,biases
+survival | Alcohol does not warm you up in the cold, it helps you lose heat | Hypothermia (Mayo Clinic) (Mayo Clinic) | cold,first-aid,health
+mind | Bluffing is not lying: the bluffer does not care what is true | On Bullshit (Harry G. Frankfurt) | communication,ethics,thinking
+world | The 1973 oil embargo showed how fragile cheap energy had made rich countries | 1973 oil crisis | economics,energy,geopolitics
+life | A countdown timer is a sales tool, so wait before you buy | Influence: Science and Practice (Robert B. Cialdini) | money,shopping,persuasion
+survival | Heavy sweating, dizziness and cramps mean cool down now | Heat exhaustion and heatstroke (NHS) (NHS) | heat,first-aid,health
+mind | A change of place will not fix what you carry with you | Letters from a Stoic (Letter 28) (Seneca) | stoicism,philosophy,mindset
+world | Light got so cheap that official price indexes struggled to count it | Do Real-Output and Real-Wage Measures Capture Reality? The History of Lighting Suggests Not (William D. Nordhaus) | economics,history,technology
+life | Staying wealthy takes a different skill than getting wealthy | The Psychology of Money (Morgan Housel) | money,investing,habits
+survival | Treat sunburn by cooling it, covering it and drinking more water | How to treat sunburn (American Academy of Dermatology) (American Academy of Dermatology) | sun,first-aid,health
+mind | Skill is finding the natural gaps instead of forcing the cut | The Complete Works of Zhuangzi (Zhuangzi (trans. Burton Watson)) | philosophy,skill,mindset
+world | Factories had electric motors for decades before productivity jumped | The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox (Paul A. David) | economics,technology,history
+life | Ask for the total price, including every fee, before you commit | Drip pricing | money,shopping,consumer-rights
+survival | Put used needles in a sturdy sharps container, never loose in the bin | Safe Needle Disposal (U.S. Food and Drug Administration) (U.S. Food and Drug Administration) | first-aid,health,safety
+mind | Do not do to others what you would not want done to you | Analects (Confucius) | philosophy,ethics,relationships
+world | Growth means old industries die so new ones can be born | Capitalism, Socialism and Democracy (Joseph A. Schumpeter) | economics,business,technology
+life | Pay in the local currency abroad, not in your own | Dynamic currency conversion | money,travel,consumer-rights
+survival | With a grizzly, how it attacks decides whether you play dead | Bear Safety (National Park Service) (National Park Service) | wildlife,outdoors,safety
+mind | You trust others' views of you above your own, which is odd | Meditations (Book 12) (Marcus Aurelius) | stoicism,social,mindset
+world | Kidney swaps let incompatible pairs trade donors and save lives | Kidney paired donation | economics,health,markets
+life | Debit overdraft is opt-in, so you can say no to it | What is an overdraft fee? (Consumer Financial Protection Bureau) | money,consumer-rights,debt
+survival | At hot springs, stay on the boardwalk: the ground can be a thin crust | Thermal Safety (Yellowstone National Park, National Park Service) (National Park Service) | outdoors,travel,safety
+mind | Handle hard things while they are still small | Tao Te Ching (Laozi) | philosophy,planning,mindset
+world | When the winner pays the runner-up's bid, bidding your true value is best | Vickrey auction | economics,game-theory,markets
+life | Check your earnings record, since your benefits are built on it | my Social Security (Social Security Administration) | money,saving,career
+survival | In the desert, ration your sweat, not your water | Survival (FM 21-76) (U.S. Army) | outdoors,heat,water
+mind | Plans meet friction: many small snags that no plan listed | On War (Carl von Clausewitz) | planning,mental-models,problem-solving
+world | A tax on land cannot shrink the land supply, which is why economists like it | Progress and Poverty (Henry George) | economics,cities,policy
+life | Your savings account may pay far less than the best rate on offer | National Rates and Rate Caps (Federal Deposit Insurance Corporation) | money,saving
+survival | Stay out of a truck's blind spots: no mirror view, no driver view | Share the Road Safely (Federal Motor Carrier Safety Administration) (Federal Motor Carrier Safety Administration) | driving,safety
+mind | A true belief you reached by luck is not knowledge | Is Justified True Belief Knowledge? (Edmund L. Gettier) | philosophy,beliefs,thinking
+world | An outbreak grows if each case infects more than one other person | Basic reproduction number | health,science,math
+life | A standard drink is smaller than the glass you are usually handed | What Is A Standard Drink? (National Institute on Alcohol Abuse and Alcoholism) | health,alcohol
+survival | Clear snow and ice off the roof, hood and lights before you drive | Winter Driving Tips (AAA) (AAA) | driving,winter,safety
+mind | No sharp line does not mean no difference | Sorites paradox | argument,thinking,philosophy
+world | In many outbreaks a small share of cases cause most of the spread | Superspreading event | health,science,statistics
+life | Sipping sugary drinks all day is harder on teeth than one sitting | Tooth decay | health,hygiene,nutrition
+survival | Never leave a baby or young child alone with any dog | Preventing Dog Bites (American Veterinary Medical Association) (American Veterinary Medical Association) | children,pets,safety
+mind | Talking in a like-minded group pushes everyone further out | Group polarization | groups,social,biases
+world | A 1962 book showed how pesticides build up as they climb the food chain | Silent Spring (Rachel Carson) | environment,science,history
+life | Set up your desk so your joints rest in neutral positions | Computer Workstations eTool (Occupational Safety and Health Administration) | health,productivity,technology
+survival | Check recalls on products you own, and sign up for alerts | Recalls (U.S. Consumer Product Safety Commission) (U.S. Consumer Product Safety Commission) | home-safety,children,safety
+mind | People copy those before them and ignore what they themselves know | Information cascade | social,decision-making,biases
+world | Mendeleev left gaps in his table, and the missing elements turned up | Dmitri Mendeleev | science,history,thinking
+life | Put healthy food in easy reach and junk out of sight | Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard H. Thaler and Cass R. Sunstein) | health,nutrition,habits
+survival | Measure liquid medicine with the dosing tool, never a kitchen spoon | Using Over-the-Counter Medicines Safely (U.S. Food and Drug Administration) (U.S. Food and Drug Administration) | medicine,children,poisoning
+mind | Things look more valuable when they seem to be running out | Influence: The Psychology of Persuasion (Robert B. Cialdini) | influence,persuasion,biases
+world | Detectors sensed two black holes merging by a stretch smaller than a proton | First observation of gravitational waves | science,physics,space
+life | A year of brisk walking enlarged a memory region in older adults | Exercise training increases size of hippocampus and improves memory (Kirk I. Erickson and colleagues, Proceedings of the National Academy of Sciences, 2011) | health,exercise,memory
+survival | Do not open an unexpected attachment, even from a name you know | Using Caution with Email Attachments (Cybersecurity and Infrastructure Security Agency) (Cybersecurity and Infrastructure Security Agency) | online-safety,phishing,scams
+mind | Sleep after learning helps the memory stick | Sleep and memory | learning,memory,sleep
+world | Galaxies spin too fast for their visible stars, so unseen mass holds them | Vera Rubin | science,space,history
+life | People who cook dinner at home tend to eat a healthier diet | Is cooking at home associated with better diet quality or weight-loss intention? (Julia A. Wolfson and Sara N. Bleich, Public Health Nutrition, 2015) | health,nutrition,habits
+survival | No real bank will ask you to move money to a safe account | Take Five to Stop Fraud (UK Finance) (UK Finance) | scams,money,online-safety
+mind | Each action is a vote for who you are becoming | Atomic Habits (James Clear) | habits,mindset,self-improvement
+world | Airliner windows are rounded because square corners crack | de Havilland Comet | engineering,safety,history
+life | Test a gloomy thought against the evidence before you believe it | Cognitive behavioral therapy | mental-health,stress,thinking
+survival | At a card machine, shield the keypad and check for loose parts | Skimming (Federal Bureau of Investigation) (Federal Bureau of Investigation) | money,scams,personal-safety
+mind | Aim to get better at it, not to look good at it | Goals: An approach to motivation and achievement (Elaine S. Elliott and Carol S. Dweck) | psychology,motivation,learning
+world | The first hotline between Washington and Moscow was a teletype, not a phone | Moscow-Washington hotline | history,geopolitics,nuclear
+life | Get your cholesterol checked, because high levels cause no symptoms | About Cholesterol (American Heart Association) | health,heart
+survival | In the US, call or text 988 in a mental health crisis | 988 Suicide and Crisis Lifeline (988 Suicide and Crisis Lifeline) | mental-health,emergencies,communication
+mind | Slow down a good moment on purpose to get more from it | Savoring: A New Model of Positive Experience (Fred B. Bryant and Joseph Veroff) | happiness,emotions,psychology
+world | Farm homes got electricity when government decided profit was not the test | Tennessee Valley Authority | history,energy,policy
+life | Quitting smoking works better with medication or support than willpower alone | Nicotine replacement therapy versus control for smoking cessation (Jamie Hartmann-Boyce and colleagues, Cochrane Database of Systematic Reviews, 2018) | health,habits,mental-health
+survival | Keep a go bag packed by the door for a fast evacuation | Build a Kit (Ready.gov) (Ready.gov (FEMA)) | preparedness,disasters,evacuation
+mind | Add a safety buffer sized for the errors you cannot see | The Intelligent Investor (Benjamin Graham) | mental-models,risk,decision-making
+world | Britain industrialised first because labour was dear and coal was cheap | The British Industrial Revolution in Global Perspective (Robert C. Allen) | economics,history,technology
+life | Aim to lose one to two pounds a week, not to crash diet | Steps for Losing Weight (Centers for Disease Control and Prevention) | health,weight,habits
+survival | Stay home when you are sick, and return once you are on the mend | Preventing Spread of Respiratory Viruses When You're Sick (Centers for Disease Control and Prevention) (Centers for Disease Control and Prevention) | health,safety,preparedness
+mind | Avoid any bet that can wipe you out, however good the odds | Risk of ruin | risk,probability,decision-making
+world | Rome tried to cap every price in 301 AD and the law was largely ignored | Diocletian's Edict on Maximum Prices | history,economics,policy
+life | Glaucoma steals sight silently, so get a dilated eye exam | Glaucoma (National Eye Institute) | health,safety
+survival | Have a certified technician check your child's car seat installation | Car Seats and Booster Seats (National Highway Traffic Safety Administration) (National Highway Traffic Safety Administration) | children,driving,safety
+mind | Each extra hour of the same effort adds less than the last | Diminishing returns | mental-models,economics,productivity
+world | For the very poor, a rise in rice prices may make them buy more rice | Giffen Behavior and Subsistence Consumption (Robert T. Jensen and Nolan H. Miller) | economics,markets,food
+life | Teen athletes who sleep less get injured more often | Chronic lack of sleep is associated with increased sports injuries in adolescent athletes (Matthew D. Milewski and colleagues, Journal of Pediatric Orthopaedics, 2014) | sleep,fitness,children
+survival | Keep a child in a booster until the seat belt fits properly | Car Seats: Information for Families (HealthyChildren.org, American Academy of Pediatrics) (American Academy of Pediatrics) | children,driving,safety
+mind | Ask whose interests the person advising you is serving | Principal-agent problem | economics,decision-making,mental-models
+world | New money helps whoever gets it first, before prices have risen | Cantillon effect | economics,money,history
+life | Night shifts need a plan for sleep, light and caffeine | Work Schedules: Shift Work and Long Hours (National Institute for Occupational Safety and Health) | sleep,career,health
+survival | Children under 13 are safest in the back seat | Child Passenger Safety: Get the Facts (Centers for Disease Control and Prevention) (Centers for Disease Control and Prevention) | children,driving,safety
+mind | Slow feedback makes you overshoot, so change in small steps | Thinking in Systems: A Primer (Donella H. Meadows) | systems,mental-models,planning
+world | Britain taxed imported grain for decades, and repeal split a party | Corn Laws | history,economics,trade
+life | Matching time in bed to time asleep can rebuild broken sleep | Cognitive behavioral therapy for insomnia | sleep,insomnia,health
+survival | If someone with dementia may wander, keep ID and a recent photo ready | Wandering (Alzheimer's Association) (Alzheimer's Association) | older-adults,safety,family
+mind | When several biases push the same way, the effect multiplies | The Psychology of Human Misjudgment (Charles T. Munger) | biases,mental-models,psychology
+world | Long calm in markets can itself plant the seeds of the next crash | Minsky moment | economics,money,thinking
+life | One sleepless night makes your brain react harder to upsetting things | The human emotional brain without sleep: a prefrontal amygdala disconnect (Seung-Schik Yoo, Ninad Gujar, Peter Hu, Ferenc A. Jolesz and Matthew P. Walker, Current Biology, 2007) | sleep,mental-health,stress
+survival | In an older home, wet-wipe dust and keep children from peeling paint | Protect Your Family From Sources of Lead (U.S. Environmental Protection Agency) (U.S. Environmental Protection Agency) | home-safety,children,health
+mind | Ask questions that let the other person find the gap themselves | Socratic method | communication,thinking,philosophy
+world | SWIFT only carries bank messages, which is why it works as a sanction tool | Society for Worldwide Interbank Financial Telecommunication | money,geopolitics,technology
+life | Staying up late on purpose is a real pattern called bedtime procrastination | Bedtime procrastination: introducing a new area of procrastination (Floor M. Kroese and colleagues, Frontiers in Psychology, 2014) | sleep,habits,productivity
+survival | Wear safety glasses for mowing, drilling and any job that throws debris | Eye Injury Prevention (American Academy of Ophthalmology) (American Academy of Ophthalmology) | home-safety,eyes,injuries
+mind | Knowing an illusion is false does not make it stop | Muller-Lyer illusion | perception,biases,thinking
+world | Britain sold opium to China to pay for tea, and fought two wars over it | First Opium War | history,trade,geopolitics
+life | The afternoon slump is partly your body clock, not only your lunch | Postprandial somnolence | sleep,productivity,health
+survival | Unplug a machine and let it stop completely before clearing a jam | Control of Hazardous Energy (Lockout/Tagout) (Occupational Safety and Health Administration) (Occupational Safety and Health Administration) | work,injuries,safety
+mind | Novelty makes a stretch of time feel longer when you look back | Time perception | psychology,memory,perception
+world | An intercepted telegram helped pull the United States into the First World War | Zimmermann Telegram | history,geopolitics,information
+life | Ask what, not why, when you examine your own behavior | Insight: Why We're Not as Self-Aware as We Think (Tasha Eurich) | communication,self-awareness,mental-health
+survival | Keep hot drinks out of a child's reach, a cup can scald a small body | Burn Safety (Safe Kids Worldwide) (Safe Kids Worldwide) | children,burns,home-safety
+mind | Your future self can feel like a stranger, so make them familiar | Increasing Saving Behavior Through Age-Progressed Renderings of the Future Self (Hal E. Hershfield and others) | self-control,money,psychology
+world | Gandhi marched to the sea to break a salt tax and turned a law into a symbol | Salt March | history,politics,cooperation
+life | Strangers enjoy deep questions more than you expect | Overly shallow?: Miscalibrated expectations create a barrier to deeper conversation (Michael Kardas, Amit Kumar and Nicholas Epley, Journal of Personality and Social Psychology, 2022) | communication,friendship,happiness
+survival | Apps like PulsePoint alert trained volunteers to nearby cardiac arrests | PulsePoint Foundation (PulsePoint Foundation) | first-aid,cpr,emergencies
+mind | An audience helps what you know well and hurts what you are learning | Social facilitation | psychology,skill,social
+world | The Library of Alexandria did not burn in one night; it faded through neglect | Library of Alexandria | history,thinking,science
+life | Groups where everyone speaks about equally solve problems better | Evidence for a Collective Intelligence Factor in the Performance of Human Groups (Anita Williams Woolley, Christopher F. Chabris, Alex Pentland, Nada Hashmi and Thomas W. Malone, Science, 2010) | communication,teams,productivity
+survival | Tell young children who to ask for help if you get separated in public | Child Safety Tips (National Center for Missing & Exploited Children) (National Center for Missing & Exploited Children) | children,safety,personal-safety
+mind | Some goals only pay off if everyone commits, so trust comes first | Stag hunt | cooperation,decision-making,mental-models
+world | Piltdown Man fooled experts for 40 years because it was what they hoped to find | Piltdown Man | science,history,thinking
+life | Notice the story you add to the facts before you react | Crucial Conversations (Kerry Patterson, Joseph Grenny, Ron McMillan and Al Switzler) | communication,conflict,emotions
+survival | Wear sunglasses that block UV, not just dark lenses | Sun protection (World Health Organization) (World Health Organization) | sun,eyes,health
+mind | When buyers cannot judge quality, the good sellers leave | The Market for Lemons: Quality Uncertainty and the Market Mechanism (George A. Akerlof) | economics,mental-models,decision-making
+world | At Bhopal in 1984 several safety systems were off or broken when the gas leaked | Bhopal disaster | safety,history,engineering
+life | Ask what else once more before you jump in with advice | The Coaching Habit (Michael Bungay Stanier) | communication,listening,career
+survival | Never smoke in bed, and put cigarettes out in a deep, sturdy ashtray | Smoking Materials (National Fire Protection Association) (National Fire Protection Association) | fire,home-safety,safety
+mind | What is true of the parts is not always true of the whole | Fallacy of composition | argument,thinking
+world | After the Titanic, ships had to carry a lifeboat seat for everyone aboard | International Convention for the Safety of Life at Sea | safety,history,policy
+life | Use a person's name early and they warm to you | How to Win Friends and Influence People (Dale Carnegie) | communication,relationships,persuasion
+survival | Walk around your vehicle before you reverse out | Kids and Cars (Kids and Cars) | children,driving,safety
+mind | Natural does not mean safe, and artificial does not mean harmful | Appeal to nature | argument,beliefs,thinking
+world | Two of the three wild polio types are gone, and cases are down over 99 percent | Global Polio Eradication Initiative (World Health Organization) | health,history,cooperation
+life | People spot lies only slightly better than a coin flip | Accuracy of deception judgments (Charles F. Bond Jr. and Bella M. DePaulo, Personality and Social Psychology Review, 2006) | communication,biases,persuasion
+survival | Alcohol is a leading known factor in boating deaths, so keep the skipper sober | Boating Under the Influence (U.S. Coast Guard) (U.S. Coast Guard) | boating,water-safety,safety
+mind | If the conclusion hides in your premise, you proved nothing | Circular reasoning | argument,thinking
+world | A treated bed net protects the household by killing mosquitoes that touch it | Mosquito net | health,science,technology
+life | Build a golden bridge so they can say yes and keep their face | Getting Past No: Negotiating Your Way from Confrontation to Cooperation (William Ury) | negotiation,conflict,persuasion
+survival | Check the marine forecast, and head in before the weather turns | Boating Safety (U.S. Coast Guard) (U.S. Coast Guard) | boating,weather,water-safety
+mind | The truth is not always halfway between two positions | Argument to moderation | argument,biases,thinking
+world | Monsoons are a giant sea breeze driven by land heating faster than the ocean | Monsoon | science,earth,climate
+life | Check five core concerns when a negotiation turns emotional | Beyond Reason: Using Emotions as You Negotiate (Roger Fisher and Daniel Shapiro) | negotiation,emotions,conflict
+survival | Ask what you are protecting and from whom before choosing security tools | Your Security Plan (Surveillance Self-Defense, Electronic Frontier Foundation) (Electronic Frontier Foundation) | online-safety,privacy,accounts
+mind | A question can smuggle in a claim you never agreed to | Loaded question | argument,communication,language
+world | A solar cell is a sandwich that pushes light-freed electrons one way | Solar cell | science,technology,energy
+life | Set your ceiling before a bidding war so pride does not set it | Dollar auction | negotiation,money,biases
+survival | Use end-to-end encrypted messaging for conversations that need to stay private | Communicating with Others (Surveillance Self-Defense, Electronic Frontier Foundation) (Electronic Frontier Foundation) | online-safety,privacy,communication
+mind | A bad argument for a claim does not make the claim false | Argument from fallacy | argument,thinking,beliefs
+world | Most of a modern jet's thrust comes from air that never burns | Turbofan | technology,physics,engineering
+life | Hold a weekly review so your task system stays trustworthy | Getting Things Done (David Allen) | productivity,career,habits
+survival | Keep sturdy shoes and a flashlight by your bed in quake country | Earthquakes (Ready.gov) (Ready.gov (FEMA)) | earthquakes,preparedness,home-safety
+mind | Avoiding what scares you keeps the fear alive | Exposure therapy | anxiety,psychology,resilience
+world | A steel ship floats because it displaces its own weight of water | Archimedes' principle | science,physics,engineering
+life | Ask for a short conversation about the work, not for a job | Informational interview | career,networking,learning
+survival | Outdoors in an earthquake, move to open ground away from buildings and wires | Earthquake Country Alliance (ShakeOut) (Earthquake Country Alliance) | earthquakes,disasters,safety
+mind | Studies that find nothing often go unpublished, which skews what you read | Publication bias | statistics,science,biases
+world | Surplus electricity can be stored by pumping water uphill | Pumped-storage hydroelectricity | energy,engineering,technology
+life | Ask how you will feel in ten minutes, ten months and ten years | 10-10-10: A Life-Transforming Idea (Suzy Welch) | decision-making,career,planning
+survival | Stroke symptoms that vanish still need an emergency call | Transient ischaemic attack (TIA) (NHS) (NHS) | first-aid,stroke,emergencies
+mind | One study is a hint, so wait for it to be repeated | Estimating the reproducibility of psychological science (Open Science Collaboration) | science,statistics,thinking
+world | Napoleon sold Louisiana after a slave revolt in Haiti ruined his plans | Louisiana Purchase | history,geopolitics,politics
+life | A to-do list has no time in it, so put tasks on the calendar | Deep Work: Rules for Focused Success in a Distracted World (Cal Newport) | productivity,focus,time
+survival | Teach children to hug a tree and stay put if they are lost in the woods | Hug-A-Tree and Survive (Hug-A-Tree and Survive) | children,outdoors,lost
+mind | A statistically significant result can still be tiny | The ASA Statement on p-Values: Context, Process, and Purpose (Ronald L. Wasserstein and Nicole A. Lazar) | statistics,science,thinking
+world | Deaf children in Nicaragua created a new language within a generation | Nicaraguan Sign Language | language,history,science
+life | Interrupted workers speed up, but pay for it in stress | The cost of interrupted work: more speed and stress (Gloria Mark, Daniela Gudith and Ulrich Klocke, Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2008) | productivity,focus,stress
+survival | Caught on a ridge in a storm? Get off high ground and away from lone trees | Lightning Safety Outdoors (National Weather Service) (National Weather Service) | lightning,outdoors,storms
+mind | A 50 percent higher risk can still be a tiny risk | Risk Savvy: How to Make Good Decisions (Gerd Gigerenzer) | risk,statistics,probability
+world | One man invented a writing system for his people without being able to read | Sequoyah | history,language
+life | Try the problem before the lesson, even if you will fail | Make It Stick: The Science of Successful Learning (Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel) | learning,productivity,memory
+survival | After a needlestick, wash with soap and water and get advice quickly | Needlestick injury | first-aid,injuries,health
+mind | Ask follow-up questions, because people like you more for it | It doesn't hurt to ask: Question-asking increases liking (Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson and Francesca Gino) | social,communication,relationships
+world | A degree of extra warmth for weeks makes corals expel their food algae | What is coral bleaching? (National Oceanic and Atmospheric Administration) | environment,climate,oceans
+life | Cast a vote for who you want to be with each small action | Atomic Habits (James Clear) | habits,goals,motivation
+survival | Before you wire money, confirm the instructions by phone with a number you know | Business Email Compromise (Federal Bureau of Investigation) (Federal Bureau of Investigation) | money,scams,personal-safety
+mind | After a conversation, the other person likes you more than you think | The liking gap in conversations: Do people like us more than we think? (Erica J. Boothby, Gus Cooney, Gillian M. Sandstrom and Margaret S. Clark) | social,anxiety,relationships
+world | Amazonian people made fertile black soil that still feeds crops centuries later | Terra preta | history,food,environment
+life | Most grieving people recover without therapy, and that is normal | The Other Side of Sadness (George A. Bonanno) | relationships,mental-health,family
+survival | Dampen rodent droppings before cleaning, never sweep or vacuum them dry | Hantavirus: Prevention (Centers for Disease Control and Prevention) (Centers for Disease Control and Prevention) | home-safety,health,safety
+mind | Generate ideas alone first, then bring them to the group | Brainstorming | creativity,groups,problem-solving
+world | Euler solved the seven bridges puzzle by ignoring all but connections | Seven Bridges of Konigsberg | math,history,thinking
+life | Let your child lead play for a few minutes a day | The Power of Play: A Pediatric Role in Enhancing Development in Young Children (Michael Yogman and colleagues, Pediatrics, 2018) | relationships,parenting,children
+survival | Keep children under six off the top bunk | Bunk Bed Safety (HealthyChildren.org, American Academy of Pediatrics) (American Academy of Pediatrics) | children,home-safety,injuries
+mind | You can forget where an idea came from and take it for your own | Cryptomnesia | memory,biases,creativity
+world | Osaka's rice merchants traded future rice before the West had futures | Dojima Rice Exchange | history,money,markets
+life | Stable couples keep about five good moments for each bad one in a fight | John Gottman | relationships,conflict,communication
+survival | If a toy fits through a toilet roll tube, it is a choking risk for under threes | Small Parts for Toys and Children's Products (U.S. Consumer Product Safety Commission) (U.S. Consumer Product Safety Commission) | children,choking,home-safety
+mind | Creating an excuse in advance protects your ego and costs your results | Self-handicapping | psychology,motivation,mindset
+world | The Silk Road was a web of relay trades, and the name came from a German in 1877 | Silk Road | history,trade,geography
+life | Neighborhoods with places to meet fared better in a deadly heat wave | Heat Wave: A Social Autopsy of Disaster in Chicago (Eric Klinenberg) | relationships,safety,family
+survival | Read the avalanche forecast before you head into the mountains | Avalanche.org (Avalanche.org) | outdoors,winter,preparedness
+mind | Thinking too hard about a skill you know well can make you choke | Choke: What the Secrets of the Brain Reveal About Getting It Right When You Have To (Sian Beilock) | skill,psychology,focus
+world | A Cameroon lake killed 1,700 people in 1986 with a cloud of carbon dioxide | Lake Nyos | science,safety,earth
+life | Give the gift they asked for, not the one meant to surprise | Give them what they want: The benefits of explicitness in gift exchange (Francesca Gino and Francis J. Flynn, Journal of Experimental Social Psychology, 2011) | relationships,happiness,friendship
+survival | Treat every firearm as loaded, and never point it at anything you will not shoot | Gun safety | safety,home-safety,injuries
+mind | Gentle labels make harmful acts easier to commit | Moral disengagement | ethics,psychology,language
+world | Ford built a rubber town in the Amazon, and leaf blight helped end it | Fordlandia | history,planning,environment
+life | A small blunder can make a capable person more likeable | Pratfall effect | relationships,communication,friendship
+survival | Keep matches and lighters up high and locked, children are curious about fire | Children and Fire Safety (U.S. Fire Administration) (U.S. Fire Administration) | children,fire,home-safety

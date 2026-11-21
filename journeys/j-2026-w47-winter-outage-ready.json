@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w47-winter-outage-ready",
+ "title": "Get your home through a multi-day winter outage",
+ "summary": "For anyone in a cold climate who fears a long blackout. Six steps cover a three day plan, heating one room, carbon monoxide, food safety, spotting hypothermia and a practice run.",
+ "topic": "survival",
+ "publishedAt": "2026-11-21",
+ "steps": [
+  {
+   "topic": "survival",
+   "tags": [
+    "preparedness",
+    "power-outages",
+    "winter"
+   ],
+   "title": "Plan to cope at home for at least three days",
+   "body": "After a big winter storm, roads can be blocked and crews can take days to restore power. Emergency officials suggest being ready to manage on your own for at least 72 hours. Start by listing what your home does for you on electricity: heat, light, water, food storage, phone charging.",
+   "deeper": "Why it works: help gets to the worst-hit places first, and a storm that cuts power often cuts road access too. Planning for a few days turns a crisis into an inconvenience, because you only have to bridge a known gap. Listing what depends on power shows you which gaps matter for your household.\n\nExample: a family writes down that their furnace fan needs electricity, their well pump stops without it, and a child uses a nebulizer. Each item gets a backup, such as extra blankets, stored water and a charged battery for the device.\n\nApply it today: walk through each room and write one line per power-dependent item with its backup. Then compare your list with the Make a Plan and Build a Kit pages on Ready.gov.",
+   "source": {
+    "kind": "organization",
+    "title": "Winter Weather (Ready.gov, FEMA)",
+    "author": "Ready.gov (FEMA)"
+   },
+   "id": "j-2026-w47-winter-outage-ready-001"
+  },
+  {
+   "topic": "survival",
+   "tags": [
+    "winter",
+    "power-outages",
+    "home-safety"
+   ],
+   "title": "Heat one small room instead of the whole house",
+   "body": "When the furnace stops, pick one interior room, close its door, and live there. Hang a blanket over windows, roll a towel against door gaps, and wear layers of loose clothing and a hat. A small space holds your body heat far better than a whole house.",
+   "deeper": "Why it works: heat escapes through walls, windows and gaps, and the more air you share space with, the faster your warmth is lost. A small closed room needs little heat to feel bearable, and several people in it add their body warmth. Loose layers trap air, which insulates.\n\nExample: a family of four moves sleeping bags and mattresses into a living room, closes the doors, hangs blankets over the big window and spends the outage there while the rest of the house cools.\n\nApply it today: choose your outage room now, ideally one with few windows, and store spare blankets, hats and sleeping bags in or near it. Read the Winter Storm Safety Checklist from the American Red Cross for more steps.",
+   "source": {
+    "kind": "organization",
+    "title": "Winter Storm Safety Checklist (American Red Cross)",
+    "author": "American Red Cross"
+   },
+   "id": "j-2026-w47-winter-outage-ready-002"
+  },
+  {
+   "topic": "survival",
+   "tags": [
+    "carbon-monoxide",
+    "home-safety",
+    "power-outages"
+   ],
+   "title": "Never burn charcoal or run a gas stove for heat indoors",
+   "body": "Grills, camp stoves, gas ovens and charcoal burners give off carbon monoxide, a gas you cannot see or smell that can kill within hours indoors. Use them only outdoors, far from the house. Install carbon monoxide alarms with battery backup so one still works in an outage.",
+   "deeper": "Why it works: carbon monoxide binds to red blood cells and blocks oxygen delivery, and its early symptoms such as headache, dizziness and nausea resemble flu or tiredness. People can fall asleep and not wake. A battery alarm is the only warning that does not depend on your senses.\n\nExample: after storms, emergency rooms commonly see families who brought a grill inside to keep warm, and the first sign was everyone feeling sick at once. Leaving the house for fresh air and calling 911 is the right response.\n\nApply it today: test your carbon monoxide alarms and replace dead batteries, then read the CDC guidance on carbon monoxide poisoning. If an alarm sounds or you feel dizzy, get outside and call 911 first.",
+   "source": {
+    "kind": "organization",
+    "title": "Carbon Monoxide Poisoning Prevention (Centers for Disease Control and Prevention)",
+    "author": "Centers for Disease Control and Prevention"
+   },
+   "id": "j-2026-w47-winter-outage-ready-003"
+  },
+  {
+   "topic": "survival",
+   "tags": [
+    "food-safety",
+    "power-outages",
+    "preparedness"
+   ],
+   "title": "Put an appliance thermometer in the fridge and freezer",
+   "body": "Food is safe while the fridge stays at 40 degrees Fahrenheit or below. A cheap appliance thermometer shows the real temperature when the power is out, so you can judge each item by facts instead of guessing. When in doubt, throw it out.",
+   "deeper": "Why it works: bacteria multiply quickly above 40 degrees Fahrenheit, and you cannot judge safety by smell or look. USDA advises that a closed fridge keeps food cold for about four hours, and a full freezer holds its temperature for about 48 hours if the door stays shut. A thermometer lets you check rather than guess.\n\nExample: after two days a freezer thermometer reads below freezing and the food still has ice crystals, so it can be kept. The fridge read above 40 degrees for more than two hours, so meat, milk and leftovers are discarded.\n\nApply it today: buy two appliance thermometers and place one in each compartment. Then read the USDA page on keeping food safe during an emergency, and keep a few frozen water bottles to fill empty freezer space.",
+   "source": {
+    "kind": "organization",
+    "title": "Keeping Food Safe During an Emergency (USDA Food Safety and Inspection Service)",
+    "author": "USDA Food Safety and Inspection Service"
+   },
+   "id": "j-2026-w47-winter-outage-ready-004"
+  },
+  {
+   "topic": "survival",
+   "tags": [
+    "first-aid",
+    "winter",
+    "emergencies"
+   ],
+   "title": "Know the signs of hypothermia before the house gets cold",
+   "body": "Shivering, slurred speech, clumsiness, drowsiness and confusion can mean hypothermia, when body temperature falls dangerously low. It can happen indoors in a cold house, especially to babies and older adults. Call 911, move the person to warmth, and replace wet clothes with dry.",
+   "deeper": "Why it works: the body loses heat faster than it makes it, and cold dulls judgment, so the person may not realize they are in trouble. Others must spot it. Warming the chest and core first, with dry blankets, helps, and rubbing limbs or hot baths can do harm.\n\nExample: an older neighbor, alone in a 50 degree house, begins to mumble and stops shivering. A visitor notices, calls emergency services, wraps her in dry blankets and keeps her warm until paramedics arrive.\n\nApply it today: read the CDC page on hypothermia and share the signs with your household. Then sign up for a first aid course with the American Red Cross to practise real response with an instructor.",
+   "source": {
+    "kind": "organization",
+    "title": "Cold Stress: Hypothermia (Centers for Disease Control and Prevention)",
+    "author": "Centers for Disease Control and Prevention"
+   },
+   "id": "j-2026-w47-winter-outage-ready-005"
+  },
+  {
+   "topic": "survival",
+   "tags": [
+    "preparedness",
+    "power-outages",
+    "family"
+   ],
+   "title": "Rehearse a lights-out evening before the storm does it for you",
+   "body": "Pick one evening and run your plan: lights off, no heat from the furnace, phones on low use. You will find the missing batteries, the dead radio and the forgotten can opener while the stakes are low. Fix what fails, then check on a neighbor.",
+   "deeper": "Why it works: plans fail on small details that only show up in practice. A rehearsal moves your preparation from a list on paper to habits and gear you have tried. Disaster researchers find that people with practised plans act sooner and with less confusion.\n\nExample: a household tries an evening with only flashlights and finds the headlamps are dead and no one knows where the manual can opener is. They buy batteries, and put the opener in the kit.\n\nApply it today: schedule a two hour practice this month, and write down every problem. Compare your kit with the Ready.gov power outage checklist, and consider a CERT course from FEMA for hands-on disaster training.",
+   "source": {
+    "kind": "organization",
+    "title": "Power Outages (Ready.gov, FEMA)",
+    "author": "Ready.gov (FEMA)"
+   },
+   "id": "j-2026-w47-winter-outage-ready-006"
+  }
+ ]
+}

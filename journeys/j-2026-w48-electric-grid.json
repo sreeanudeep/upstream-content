@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w48-electric-grid",
+ "title": "See how the grid keeps your lights on",
+ "summary": "For curious people who flip a switch without thinking. Six steps cover frequency, plant types, pricing, storage, cascading blackouts and how to read your own usage and bill.",
+ "topic": "world",
+ "publishedAt": "2026-11-28",
+ "steps": [
+  {
+   "topic": "world",
+   "tags": [
+    "electricity",
+    "energy",
+    "engineering"
+   ],
+   "title": "A small dip in grid frequency signals that demand is winning",
+   "body": "Most grids run on alternating current that swings at a fixed rate: 60 cycles per second in North America, 50 in much of Europe and Asia. That rate is called frequency. When people use more power than plants supply, the generators slow slightly and frequency falls. Operators watch it like a pulse.",
+   "deeper": "Why it works: The big spinning generators on a grid are locked together, so they all turn at the same speed. If demand rises faster than supply, the extra load drags on the machines and slows them a little. If supply exceeds demand, they speed up. Operators keep frequency within a narrow band, because equipment on the grid is built for it and large swings can damage machines.\n\nExample: Picture a heavy flywheel being pushed at a steady pace. Suddenly many people switch on ovens and air conditioners. The push needed rises, the flywheel slows a hair, and the control room sees frequency tick below 60 and calls for more output from plants that can respond quickly.\n\nApply it today: Look up the nominal frequency of your own country's grid, then check whether your area's grid operator publishes a live frequency or demand chart. Watch it for two minutes and note how steady the number stays.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Utility frequency",
+    "url": "https://en.wikipedia.org/wiki/Utility_frequency"
+   },
+   "id": "j-2026-w48-electric-grid-001"
+  },
+  {
+   "topic": "world",
+   "tags": [
+    "electricity",
+    "energy",
+    "power-plants"
+   ],
+   "title": "Some plants run all day and others only for the evening rush",
+   "body": "Power plants play different roles. Baseload plants, such as nuclear and many coal or hydro stations, run nearly around the clock to cover the minimum demand. Peaker plants, often gas turbines, start up for a few hours when demand spikes. They cost more per unit of power but can start quickly.",
+   "deeper": "Why it works: Demand is not flat. It bottoms out in the small hours and climbs through the day. Plants that are slow and costly to restart, but cheap to run, suit steady output. Plants that start fast but burn expensive fuel suit short bursts. Matching each kind to the part of the demand curve it fits keeps the total cost lower.\n\nExample: On a hot summer afternoon, air conditioners push demand to its daily peak. For a few hours a gas peaker that sat idle all morning is started to cover that top slice. By late evening demand falls and the peaker shuts down again, while the baseload plants never stopped.\n\nApply it today: Think of your own electricity use over a day and name the hour you use the most. Then ask whether you could shift one flexible task, such as laundry or a dishwasher run, away from the early evening peak.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Peaking power plant",
+    "url": "https://en.wikipedia.org/wiki/Peaking_power_plant"
+   },
+   "id": "j-2026-w48-electric-grid-002"
+  },
+  {
+   "topic": "world",
+   "tags": [
+    "electricity",
+    "economics",
+    "energy"
+   ],
+   "title": "Grid operators switch on the cheapest power first",
+   "body": "Wholesale electricity markets usually line up generators from lowest to highest running cost and call on them in that order until demand is met. This is called the merit order. It explains why prices jump when demand is high: the last plant needed is often the most expensive one.",
+   "deeper": "Why it works: Each plant has a marginal cost, the cost of producing one more unit of power. Wind and solar have almost none because the wind and sun are free, while gas and oil plants pay for fuel. Dispatching the cheapest first minimises the total bill. In many markets the price everyone is paid is set by the last, priciest plant needed.\n\nExample: On a mild spring night with low demand, cheap plants alone cover everything and wholesale prices stay low. During a heat wave, the operator must call plants that burn costly fuel, and the market price for that hour rises sharply even though most of the power still came from cheap sources.\n\nApply it today: Check whether your electricity plan has different prices by time of day. If it does, find the cheapest hours on your tariff and write them down, since they usually track the moments when cheap plants cover the load.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Merit order",
+    "url": "https://en.wikipedia.org/wiki/Merit_order"
+   },
+   "id": "j-2026-w48-electric-grid-003"
+  },
+  {
+   "topic": "world",
+   "tags": [
+    "energy",
+    "technology",
+    "storage"
+   ],
+   "title": "Storage lets the grid save surplus power for later",
+   "body": "Because power is hard to hold in bulk, storage is valuable. Pumped hydro uses spare power to pump water uphill, then lets it run down through turbines when needed. Large batteries do the same job faster and are being added in many places. Storage turns a midday surplus into evening supply.",
+   "deeper": "Why it works: Storage helps in two ways. It shifts energy in time, absorbing power when it is plentiful and cheap and returning it when it is scarce. It also reacts within moments to small frequency changes, which helps hold the grid steady. Pumped hydro has long been the largest form of grid storage, but it needs the right geography.\n\nExample: A region with lots of solar produces more than it needs around noon. Batteries charge then and discharge after sunset, when demand stays high but the sun is gone. Without them, the surplus noon power may be curtailed, meaning generators are told to hold back and the energy is wasted.\n\nApply it today: Find out whether your utility or local grid operator offers a program that pays households for using less power at peak times or for joining a battery scheme. Read its terms and note whether it fits how you live.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Grid energy storage",
+    "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+   },
+   "id": "j-2026-w48-electric-grid-004"
+  },
+  {
+   "topic": "world",
+   "tags": [
+    "power-outages",
+    "engineering",
+    "history"
+   ],
+   "title": "One failed line can pass its load on until a whole region goes dark",
+   "body": "Blackouts can cascade. When a line trips, its power shifts to neighbouring lines, which may then overload and trip too. In August 2003 a chain like this began in Ohio and left roughly 50 million people in the northeastern US and Canada without power. Protective switches act alone, so one failure can grow.",
+   "deeper": "Why it works: Every line and plant has protective equipment that disconnects it when it is overloaded, to avoid damage. The side effect is that each disconnection pushes more load onto what remains. If operators do not shed load or reroute power quickly, the process snowballs. Investigators of the 2003 event pointed to overgrown trees touching lines and an alarm system failure that left operators uninformed.\n\nExample: In 2003 a few lines in Ohio sagged into trees and shut down while the operator's alarm software had stopped working. Nobody saw the strain building. Within minutes the failures spread across several states and into Ontario.\n\nApply it today: Prepare for a cascade-style outage at home: keep a flashlight and a charged battery pack where you can find them in the dark, and learn your area's outage reporting number. Hands-on practice, such as a household blackout drill, beats reading alone.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Northeast blackout of 2003",
+    "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
+   },
+   "id": "j-2026-w48-electric-grid-005"
+  },
+  {
+   "topic": "world",
+   "tags": [
+    "electricity",
+    "money",
+    "energy"
+   ],
+   "title": "Learn your usage in kilowatt-hours to read your bill",
+   "body": "Your bill charges for energy in kilowatt-hours (kWh): the use of 1,000 watts for one hour. To estimate any device, multiply its watts by the hours used and divide by 1,000. Then multiply by your price per kWh. Once you know this, you can see which appliances matter and which hardly register.",
+   "deeper": "Why it works: A watt is a rate of power and a kilowatt-hour is an amount of energy, like speed and distance. Bills use energy because that is what you consume over a month. The US Department of Energy gives the same simple formula for estimating appliance use, which turns the vague idea of using a lot of power into a figure you can compare.\n\nExample: A 100 watt light left on for 10 hours uses 1 kWh. If your price is, say, 15 cents per kWh, that costs 15 cents. A 1,500 watt space heater run for the same 10 hours uses 15 kWh, fifteen times as much, so the heater matters far more than the bulb.\n\nApply it today: Pull up your latest bill and find three things: total kWh used, price per kWh and any time-of-use or demand charge. Then pick your biggest appliance, work out its kWh with the formula and compare it to your monthly total.",
+   "source": {
+    "kind": "organization",
+    "title": "Estimating Appliance and Home Electronic Energy Use (U.S. Department of Energy)",
+    "url": "https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use"
+   },
+   "id": "j-2026-w48-electric-grid-006"
+  }
+ ]
+}

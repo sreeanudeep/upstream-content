@@ -72,6 +72,14 @@
    "bytes": 271229,
    "sha256": "d4c168c71304bbf66a23176494f7d25f13f8e036e033a70db576f8c2e840ad2a",
    "publishedAt": "2026-11-21"
+  },
+  {
+   "id": "2026-w48",
+   "path": "packs/2026-w48.json",
+   "count": 200,
+   "bytes": 250203,
+   "sha256": "27a7a1044a724d009b3a5f818c8859186901bbccc335e58d10c71f17628408fd",
+   "publishedAt": "2026-11-28"
   }
  ],
  "journeys": [
@@ -164,6 +172,15 @@
    "bytes": 8706,
    "sha256": "7c699dd22c3b36e6d474d16ac245ce2a26f60577d7f23797f3db35c6f643bda0",
    "publishedAt": "2026-11-21"
+  },
+  {
+   "id": "j-2026-w48-electric-grid",
+   "path": "journeys/j-2026-w48-electric-grid.json",
+   "title": "See how the grid keeps your lights on",
+   "steps": 6,
+   "bytes": 9750,
+   "sha256": "241e032b8c81a33b98645875ab758fb2d3cbb95e4c2850a18b2af366cf1f228c",
+   "publishedAt": "2026-11-28"
   }
  ]
 }

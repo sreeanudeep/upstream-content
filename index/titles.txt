@@ -1618,3 +1618,203 @@ mind | Gentle labels make harmful acts easier to commit | Moral disengagement | 
 world | Ford built a rubber town in the Amazon, and leaf blight helped end it | Fordlandia | history,planning,environment
 life | A small blunder can make a capable person more likeable | Pratfall effect | relationships,communication,friendship
 survival | Keep matches and lighters up high and locked, children are curious about fire | Children and Fire Safety (U.S. Fire Administration) (U.S. Fire Administration) | children,fire,home-safety
+mind | In the Monty Hall game, switching doors wins twice as often | Monty Hall problem | probability,biases
+world | Humid heat can be deadly even when the thermometer looks mild | Wet-bulb temperature | science,climate
+life | A loss hurts about twice as much as an equal gain pleases | Prospect Theory: An Analysis of Decision under Risk (Daniel Kahneman and Amos Tversky) | money,biases,decision-making
+survival | For choking, alternate five back blows and five abdominal thrusts | First Aid/CPR/AED Participant's Manual (American Red Cross) | first-aid,choking
+mind | In a room of 23 people, two share a birthday more often than not | Birthday problem | probability,statistics
+world | Thunder is air snapping outward after lightning heats it | Thunder | science,weather
+life | The first number you hear drags your own guess toward it | Judgment under Uncertainty: Heuristics and Biases (Amos Tversky and Daniel Kahneman) | money,negotiation,biases
+survival | Cardiac arrest survival is a chain: call, CPR, shock, then hospital care | Chain of survival | first-aid,cpr,emergency-response
+mind | With enough chances, one in a million events become routine | Methods for studying coincidences (Persi Diaconis and Frederick Mosteller) | probability,statistics
+world | Mountains make one side wet and the other side a desert | Rain shadow | geography,climate
+life | Urgent messages about your account are a reason to stop, not to click | How to Recognize and Avoid Phishing Scams (Federal Trade Commission consumer advice) (Federal Trade Commission) | money,scams,safety
+survival | Give paramedics the SAMPLE facts: signs, allergies, medicines, history | SAMPLE history | first-aid,emergency-response
+mind | A pattern across groups may not hold for the people inside them | Ecological fallacy | statistics,reasoning
+world | A Danish seismologist proved Earth has a solid core inside its liquid core | Inge Lehmann | science,earth
+life | Free trials are built to turn into payments you forget about | Negative option billing | money,subscriptions,habits
+survival | With heart attack signs, call an ambulance rather than driving yourself | Warning Signs of a Heart Attack (American Heart Association) | first-aid,heart-attack
+mind | A fraction with big numbers can look larger than a smaller true share | Numeracy, ratio bias, and denominator neglect in judgments of risk and probability (Valerie F. Reyna and Charles J. Brainerd) | probability,risk
+world | Earth's magnetic north and south have swapped many times | Geomagnetic reversal | science,earth
+life | Your health plan has a ceiling on what you can pay in a year | Out-of-pocket maximum/limit (HealthCare.gov glossary) (HealthCare.gov) | money,insurance,health
+survival | After a severe allergic reaction improves, you still need the hospital | Anaphylaxis | first-aid,allergy
+mind | After a win, you treat the winnings as if they are not yours to lose | Gambling with the house money and trying to break even: The effects of prior outcomes on risky choice (Richard H. Thaler and Eric J. Johnson) | money,biases,risk
+world | Flat window glass is made by floating molten glass on molten tin | Float glass | technology,history
+life | Look for the failures that are missing from the success stories | Survivorship bias | money,investing,biases
+survival | Dry a wet chest and move any patch before placing AED pads | First Aid/CPR/AED Participant's Manual (American Red Cross) | first-aid,aed
+mind | People sell winners too early and hold losers too long | The disposition to sell winners too early and ride losers too long: Theory and evidence (Hersh Shefrin and Meir Statman) | money,biases,investing
+world | Rubber only became useful once sulfur and heat tamed it | Vulcanization | technology,history
+life | Imagine the project failed, then explain why | Performing a Project Premortem (Harvard Business Review, 2007) (Gary Klein) | career,decision-making,planning
+survival | Rinse a jellyfish sting with seawater and lift off tentacles with tweezers | Jellyfish and other sea creature stings (NHS) | first-aid,marine,outdoors
+mind | The winner of an auction is the person most likely to have overpaid | The Winner's Curse: Paradoxes and Anomalies of Economic Life (Richard H. Thaler) | decision-making,money,biases
+world | Helium is leaking away from Earth because it is too light to stay | Helium | science,space
+life | Doing fewer things better beats doing everything adequately | Essentialism: The Disciplined Pursuit of Less (Greg McKeown) | career,focus,priorities
+survival | A wound that grows redder, hotter or more painful may be infected | Cuts and grazes (NHS) | first-aid,wounds
+mind | Asking for something big first can make a smaller request get a yes | Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique (Robert B. Cialdini et al.) | persuasion,social-influence
+world | Water boils at a lower temperature the higher you climb | Boiling point | science,food
+life | Old contacts know things your current circle does not | Dormant Ties: The Value of Reconnecting (Organization Science, 2011) (Daniel Z. Levin, Jorge Walter and J. Keith Murnighan) | career,networking,relationships
+survival | In a crowd of injured people, ask those who can walk to move away first | Simple triage and rapid treatment | emergency-response,first-aid,triage
+mind | A good proposal sounds worse when it comes from the other side | Reactive devaluation | negotiation,biases
+world | Airlines route everyone through a hub because it multiplies the connections | Spoke-hub distribution paradigm | technology,business
+life | Interviewers ask about the past because it predicts the future | Job interview | career,interviews,communication
+survival | Take away heat, fuel or oxygen and a fire dies | Fire triangle | fire,safety-principles
+mind | After you choose, you remember the pick as better than it was | Choice-supportive bias | biases,memory,decision-making
+world | One kind of code is provably unbreakable, but only if used once | One-time pad | cryptography,history
+life | Pair one ambitious goal with a few numbers that prove you hit it | Measure What Matters (John Doerr) | career,goals,management
+survival | The wrong fire extinguisher can feed the fire, so check its class label | Fire class | fire,safety-principles
+mind | Do not assume what one side gains, the other side must lose | Zero-sum thinking | negotiation,thinking
+world | Punched cards ran looms long before they ran computers | Jacquard machine | technology,history
+life | A structured warm-up can cut sports injuries | Comprehensive warm-up programme to prevent injuries in young female footballers: cluster randomised controlled trial (BMJ, 2008) (Torbjorn Soligard and colleagues) | fitness,injury-prevention,exercise
+survival | Go 200 feet from water, camp and trail when nature calls | Dispose of Waste Properly (Leave No Trace Center for Outdoor Ethics) | outdoors,hiking,environment
+mind | People who copy your posture and gestures tend to like you more | The chameleon effect: The perception-behavior link and social interaction (Tanya L. Chartrand and John A. Bargh) | thinking,social-influence
+world | The first computer program was written for a machine that was never built | Ada Lovelace | technology,history
+life | About 100 steps a minute is a good rule for brisk walking | Walking cadence (steps/min) and intensity in 21 to 40 year olds: CADENCE-adults (International Journal of Behavioral Nutrition and Physical Activity, 2019) (Catrine Tudor-Locke and colleagues) | fitness,walking,exercise
+survival | On the slopes, stay in control and give people below you the right of way | Your Responsibility Code (National Ski Areas Association) | outdoors,skiing,safety-rules
+mind | People get promoted until they land in a job they cannot do well | The Peter Principle: Why Things Always Go Wrong (Laurence J. Peter and Raymond Hull) | career,systems
+world | Google began as a bet that a link is a vote | The Anatomy of a Large-Scale Hypertextual Web Search Engine (Sergey Brin and Lawrence Page) | technology,internet
+life | Writing three good things each night lifted mood for months | Positive Psychology Progress: Empirical Validation of Interventions (American Psychologist, 2005) (Martin E. P. Seligman, Tracy A. Steen, Nansook Park and Christopher Peterson) | happiness,gratitude,habits
+survival | Use handrails and catching features so you know when you are off course | Orienteering | navigation,outdoors
+mind | Decide which regrets you can live with before you choose | Regret (emotion) | decision-making,regret
+world | The telegraph was the first internet and brought the first online scams | The Victorian Internet (Tom Standage) | technology,history
+life | Lifestyle change cut diabetes risk more than a drug in a big trial | Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin (New England Journal of Medicine, 2002) (William C. Knowler and colleagues) | health,prevention,diabetes
+survival | Find east and west by marking the tip of a stick's shadow twice | Survival (FM 21-76) (U.S. Army) | navigation,outdoors,survival-skills
+mind | You can keep up with about 150 relationships, and the closest are far fewer | Dunbar's number | relationships,social-groups
+world | A scheme to pay off France's debts became the first great bubble in shares | Mississippi Company | economics,history
+life | On a food label, 5 percent daily value is low and 20 percent is high | How to Understand and Use the Nutrition Facts Label (US Food and Drug Administration) (US Food and Drug Administration) | nutrition,food-labels,health
+survival | Lay out a ground signal: V means help, X means a doctor is needed | Ground-to-air signal | outdoors,rescue,signals
+mind | We often want things because someone else wanted them first | Deceit, Desire and the Novel (René Girard) | desire,psychology,philosophy
+world | Deposit insurance ended the habit of bank runs in the United States | Federal Deposit Insurance Corporation | economics,history
+life | Lifting weights is linked to fewer symptoms of depression | Association of Efficacy of Resistance Exercise Training With Depressive Symptoms: Meta-analysis and Meta-regression Analysis of Randomized Clinical Trials (JAMA Psychiatry, 2018) (Brett R. Gordon and colleagues) | fitness,mental-health,strength
+survival | Accidents happen when holes in several safety layers line up | Swiss cheese model | safety-principles,systems,risk
+mind | Learn from tasks you can do with help, not those you can do alone | Mind in Society: The Development of Higher Psychological Processes (Lev S. Vygotsky) | learning,teaching
+world | Limited liability lets people invest without risking everything | Limited liability | economics,business
+life | Tense and release your muscles to ease into sleep | Progressive muscle relaxation | sleep,relaxation,stress
+survival | When a risky shortcut keeps working, it quietly becomes normal | Normalization of deviance | safety-principles,risk
+mind | Highlighting and rereading feel like study but rank low in the evidence | Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology (John Dunlosky et al.) | learning,study
+world | Venice wrote the first patent law to reward inventors for a limited time | Venetian Patent Statute | history,technology
+life | Sleeping late on days off can leave you feeling jet-lagged | Social Jetlag and Obesity (Current Biology, 2012) (Till Roenneberg and colleagues) | sleep,body-clock,health
+survival | Remove the hazard first and rely on protective gear last | Hierarchy of Controls (National Institute for Occupational Safety and Health) | safety-principles,risk,workplace
+mind | People who think they are in the minority tend to fall silent | Spiral of silence | social-influence,groups
+world | A tontine paid the last survivor the most, and rulers loved it | Tontine | economics,history
+life | We blame people's character for what is often their situation | Fundamental attribution error | communication,relationships,biases
+survival | Plan for before, during and after an injury using the Haddon matrix | Haddon matrix | safety-principles,risk,injury-prevention
+mind | Outsiders look alike to us, while our own group looks varied | Outgroup homogeneity effect | bias,social-groups
+world | The auction winner is often the person who overestimated the most | Winner's curse | economics,psychology
+life | Couples who say we in an argument tend to fare better | We can work it out: Age differences in relational pronouns, physiology, and behavior in marital conflict (Psychology and Aging, 2009) (Benjamin H. Seider, Gilad Hirschberger, Kristin L. Nelson and Robert W. Levenson) | relationships,communication,couples
+survival | A short checklist catches the mistakes that experts forget | The Checklist Manifesto (Atul Gawande) | checklists,preparation,safety-principles
+mind | Personality varies along five scales, not into sixteen types | Big Five personality traits | personality,psychology
+world | Organ donation rates depend on which box is ticked by default | Do Defaults Save Lives? (Eric J. Johnson and Daniel Goldstein) | economics,decision-making
+life | Assume carelessness before you assume bad intent | Hanlon's razor | communication,relationships,mental-models
+survival | Awareness has three levels: notice, understand, predict | Situation awareness | situational-awareness,personal-safety,mindset
+mind | Practice coping with small doses of stress to handle bigger ones | Stress inoculation training | resilience,stress,psychology
+world | People reject a free gift if they think the split is unfair | Ultimatum game | economics,psychology
+life | You have five basic ways to handle a conflict, so pick one on purpose | Thomas-Kilmann Conflict Mode Instrument | communication,conflict,negotiation
+survival | In a fast-changing emergency, keep cycling: observe, orient, decide, act | OODA loop | decision-making,mindset,emergency-response
+mind | Two quick breaths in and one long breath out can calm you | Brief structured respiration practices enhance mood and reduce physiological arousal (Melis Yilmaz Balban et al.) | stress,emotion-regulation,breathing
+world | Richer countries are not always happier over time, which is still debated | Easterlin paradox | economics,happiness
+life | The same facts framed as loss or gain lead to different choices | Framing effect (psychology) | decision-making,negotiation,biases
+survival | Following fresh tracks feels safe, which is exactly the trap | Heuristic Traps in Recreational Avalanche Accidents: Evidence and Implications (Ian McCammon) | mountains,avalanche,group-dynamics
+mind | Fear of missing out grows when you feel less connected | Motivational, emotional, and behavioral correlates of fear of missing out (Andrew K. Przybylski et al.) | social-media,wellbeing
+world | A fishing town became a metropolis after China tried a zone with different rules | Shenzhen | economics,geography
+life | Everyone needs a third place that is neither home nor work | The Great Good Place (Ray Oldenburg) | relationships,community,friendship
+survival | If something looks unsafe, say so plainly, whoever is in charge | Crew resource management | teamwork,aviation,workplace-safety
+mind | Recognizing the limits of your knowledge is a strength that can be measured | Cognitive and interpersonal features of intellectual humility (Mark R. Leary et al.) | humility,reasoning
+world | A country can get its way by being attractive instead of by force | Soft Power: The Means to Success in World Politics (Joseph S. Nye Jr.) | geopolitics,politics
+life | Partners can help each other grow toward their best selves | Close partner as sculptor of the ideal self: Behavioral affirmation and the Michelangelo phenomenon (Journal of Personality and Social Psychology, 1999) (Stephen M. Drigotas, Caryl E. Rusbult, Jennifer Wieselquist and Sarah W. Whitton) | relationships,couples,growth
+survival | Face the brutal facts and keep faith that you will prevail | Stockdale paradox | mindset,survival-psychology,resilience
+mind | Your worth and virtue do not depend on where you live | Lectures and Sayings (Lecture 9, That Exile Is Not an Evil) (Musonius Rufus) | stoicism,philosophy
+world | A 1946 cable from Moscow gave the West its Cold War strategy | Long Telegram | geopolitics,history
+life | Seeing stress as helpful changes how you respond to it | Rethinking stress: The role of mindsets in determining the stress response (Journal of Personality and Social Psychology, 2013) (Alia J. Crum, Peter Salovey and Shawn Achor) | mind,stress,health
+survival | Shackleton's crew survived by turning one huge crisis into small steps | Imperial Trans-Antarctic Expedition | history,survival-skills,mindset
+mind | Test for skill by asking if you could lose on purpose | The Success Equation: Untangling Skill and Luck in Business, Sports, and Investing (Michael J. Mauboussin) | luck,skill,decision-making
+world | The domino theory made small countries seem vital for a bigger reason | Domino theory | geopolitics,history
+life | A slightly stronger partner can make you work harder | Aerobic exercise is promoted when individual performance affects the group: A test of the Kohler motivation gain effect (Annals of Behavioral Medicine, 2012) (Brandon C. Irwin, Jessica Scorniaenchi, Norbert L. Kerr, Robert A. Eisenman and Deborah L. Feltz) | fitness,motivation,habits
+survival | When things fail, inventory what you have and improvise a fix | Apollo 13 | history,problem-solving,emergency-response
+mind | When each person acts rationally, both can end up worse off | Prisoner's dilemma | game-theory,cooperation
+world | Many newly independent states tried to stay out of both Cold War blocs | Non-Aligned Movement | geopolitics,history
+life | People who know the least tend to overrate their skill the most | Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments (Journal of Personality and Social Psychology, 1999) (Justin Kruger and David Dunning) | career,biases,learning
+survival | If your gear slows your escape, drop it, as at Mann Gulch | Mann Gulch fire | history,wildfire,escape
+mind | You will never finish everything, so choose what to neglect | Four Thousand Weeks: Time Management for Mortals (Oliver Burkeman) | time,priorities,philosophy
+world | America armed its allies before it entered the Second World War | Lend-Lease | history,geopolitics
+life | Work feels best when the challenge slightly exceeds your skill | Flow: The Psychology of Optimal Experience (Mihaly Csikszentmihalyi) | career,focus,motivation
+survival | A locked exit is not an exit: lessons from the Triangle fire | Triangle Shirtwaist Factory fire | history,fire,building-safety
+mind | A ten-minute non-judgmental conversation can shift deep-seated attitudes | Durably reducing transphobia: A field experiment on door-to-door canvassing (David Broockman and Joshua Kalla) | persuasion,politics,beliefs
+world | Soot from burning cities could chill the planet and cut harvests | Nuclear winter | science,geopolitics
+life | Open offices can reduce face-to-face talk, not increase it | The impact of the 'open' workspace on human collaboration (Philosophical Transactions of the Royal Society B, 2018) (Ethan S. Bernstein and Stephen Turban) | career,workplace,communication
+survival | Cool cooked rice fast, because its spores survive cooking | Can reheating rice cause food poisoning? (NHS) | food-safety,kitchen
+mind | People change more when they say their own reasons out loud | Motivational Interviewing: Helping People Change (William R. Miller and Stephen Rollnick) | communication,change
+world | A treaty let rival nations fly over each other to build trust | Open Skies Treaty | geopolitics,technology
+life | Pay your full statement balance and card interest can be zero | What is a grace period for a credit card? (Consumer Financial Protection Bureau) (Consumer Financial Protection Bureau) | money,credit,debt
+survival | Teach children the PANTS rule: privates are private | PANTS (Underwear Rule) (NSPCC) | child-safety,personal-safety,abuse-prevention
+mind | Suspending judgment on unanswerable questions can bring calm | Outlines of Pyrrhonism (Sextus Empiricus) | skepticism,philosophy,calm
+world | The IMF has its own money, and it is a basket of currencies | Special Drawing Rights (SDR) (International Monetary Fund) | economics,geopolitics
+life | A raise into a higher tax bracket never lowers your take-home pay | Tax bracket | money,taxes,earning
+survival | Before removing suspected stalkerware, plan for your safety first | Help for victims of stalkerware (Coalition Against Stalkerware) | online-safety,privacy,abuse
+mind | Understanding what causes an emotion loosens its hold | Ethics (Part V) (Baruch Spinoza) | philosophy,emotion,stoicism
+world | When a bank is too big to fail, the public ends up as its insurer | Too big to fail | economics,finance
+life | Pay a mechanic to inspect a used car before you buy it | Buying a Used Car (Federal Trade Commission consumer advice) (Federal Trade Commission) | money,cars,safety
+survival | Learn your phone's Emergency SOS shortcut before you need it | Use Emergency SOS on your iPhone (Apple Support) | phone,emergency-response,preparation
+mind | What we call barbaric is often just what is unfamiliar | Essays (Of Cannibals) (Michel de Montaigne) | philosophy,culture,bias
+world | Markets may be so quick at using information that beating them is rare | Efficient Capital Markets: A Review of Theory and Empirical Work (Eugene F. Fama) | economics,finance
+life | People judge your face in a tenth of a second, so do not trust that judgment | First Impressions: Making Up Your Mind After a 100-Ms Exposure to a Face (Psychological Science, 2006) (Janine Willis and Alexander Todorov) | communication,relationships,psychology
+survival | With ABS, press the brake pedal hard and hold it, do not pump | Anti-lock braking system | driving,road-safety
+mind | Closeness needs a distance where it does not hurt | Parerga and Paralipomena (Volume 2) (Arthur Schopenhauer) | relationships,philosophy
+world | English spelling is a fossil of how we used to speak | Great Vowel Shift | language,history
+life | When talks stall, a neutral third party can restart them | Mediation | negotiation,conflict,communication
+survival | Clear rugs, cords and clutter before the next fall happens | Check for Safety: A Home Fall Prevention Checklist for Older Adults (Centers for Disease Control and Prevention) | home-safety,falls,older-adults
+mind | The same picture can be seen two ways, and you may see only one | Philosophical Investigations (Ludwig Wittgenstein) | perception,philosophy,disagreement
+world | Humans who herded cattle evolved to drink milk as adults | Lactase persistence | biology,history
+life | A bad night of sleep makes the next day's arguments worse | The role of sleep in interpersonal conflict: Do sleepless nights mean worse fights? (Social Psychological and Personality Science, 2014) (Amie M. Gordon and Serena Chen) | relationships,sleep,couples
+survival | Urgency, fear and authority are how social engineers get past you | Avoiding Social Engineering and Phishing Attacks (Cybersecurity and Infrastructure Security Agency) | online-safety,scams,psychology
+mind | Would you act the same way if no one could ever know? | Republic (Book II) (Plato) | ethics,character,philosophy
+world | Many people today carry a small share of Neanderthal DNA | Interbreeding between archaic and modern humans | biology,history
+life | Reframing a feeling works better than hiding it | Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being (Journal of Personality and Social Psychology, 2003) (James J. Gross and Oliver P. John) | mind,emotions,relationships
+survival | Safety gear only helps if you do not take extra risks because of it | Risk compensation | risk,psychology,gear
+mind | A long run of success is not proof that it will go on | The Problems of Philosophy (Bertrand Russell) | reasoning,philosophy,risk
+world | A frozen man found in the Alps was 5,300 years old | Ötzi | history,science
+life | Seeing your partner a bit more kindly than they see themselves helps | The benefits of positive illusions: Idealization and the construction of satisfaction in close relationships (Journal of Personality and Social Psychology, 1996) (Sandra L. Murray, John G. Holmes and Dale W. Griffin) | relationships,couples,psychology
+survival | After a disaster, register that you are safe so family do not have to chase you | Safe and Well (American Red Cross) | disaster,preparation,communication
+mind | Mild individual preferences can add up to extreme collective outcomes | Micromotives and Macrobehavior (Thomas C. Schelling) | systems,society,models
+world | Norse sailors built a settlement in North America around the year 1000 | L'Anse aux Meadows | history,exploration
+life | Track your drinks and set a limit before you start | Rethinking Drinking (National Institute on Alcohol Abuse and Alcoholism) (National Institute on Alcohol Abuse and Alcoholism) | health,alcohol,habits
+survival | A free Wi-Fi network can be a fake with the same name as the real one | Evil twin (wireless networks) | online-safety,wifi
+mind | A theory that explains every detail of one case may fail on the next | Overfitting | models,reasoning,statistics
+world | A city of thousands rose near the Mississippi long before Europeans came | Cahokia | history,cities
+life | Thaw frozen meat in the fridge, cold water or microwave, never on the counter | The Big Thaw: Safe Defrosting Methods (USDA Food Safety and Inspection Service) (US Department of Agriculture Food Safety and Inspection Service) | health,food-safety,cooking
+survival | A check that clears can still bounce, and you owe the bank | Fake Check Scams (Federal Trade Commission) | online-safety,scams,money
+mind | Knowing a similar story rarely helps unless someone points to it | Analogical problem solving (Mary L. Gick and Keith J. Holyoak) | problem-solving,analogy,creativity
+world | An African city built walls of stone without mortar and grew rich on gold trade | Great Zimbabwe | history,africa
+life | Hearing loss is one of the risks for dementia that you can change | Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission (The Lancet, 2024) (Gill Livingston and colleagues) | health,brain,prevention
+survival | It gets colder as you climb, so pack for the summit and not the trailhead | Lapse rate | outdoors,mountains,weather
+mind | Sometimes just recognizing a name is a good clue | Models of ecological rationality: The recognition heuristic (Daniel G. Goldstein and Gerd Gigerenzer) | heuristics,decision-making
+world | Europe's Little Ice Age froze the Thames and shortened growing seasons | Little Ice Age | history,climate
+life | After a concussion, rest briefly, then return in small steps | Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport, Amsterdam, October 2022 (British Journal of Sports Medicine, 2023) (Jon Patricios and colleagues) | health,sports,first-aid
+survival | Never hyperventilate before holding your breath underwater | Shallow water blackout | water-safety,swimming,first-aid
+mind | If you disagree but the team decides, commit fully anyway | 2016 Letter to Shareholders (Jeff Bezos) | decision-making,teams
+world | Seabird droppings became a global fertilizer and sparked a land grab | Guano | economics,history
+life | Sleeping on a puzzle can help you spot the hidden rule | Sleep inspires insight (Nature, 2004) (Ullrich Wagner, Steffen Gais, Hilde Haider, Rolf Verleger and Jan Born) | sleep,learning,creativity
+survival | Check the four-level travel advisory before you book a trip | Travel Advisories (U.S. Department of State) | travel,preparation
+mind | Making the good option easy changes behavior without forcing anyone | Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard H. Thaler and Cass R. Sunstein) | decision-making,design,behavior
+world | A tank of molasses burst in Boston and sent a wave through the streets | Great Molasses Flood | disasters,engineering
+life | Sleepiness has two clocks: how long you have been awake and the time of day | A two process model of sleep regulation (Human Neurobiology, 1982) (Alexander A. Borbely) | sleep,body-clock,science
+survival | Your health insurance may not cover you abroad, so check before you go | Your Health Abroad (U.S. Department of State) | travel,health,insurance
+mind | When stakes are lopsided, even a low chance can decide the choice | Pensees (Blaise Pascal) | decision-making,risk,philosophy
+world | A dam held firm while a landslide pushed its lake over the top | Vajont Dam | disasters,engineering
+life | A payday loan fee looks small and carries a very high interest rate | What is a payday loan? (Consumer Financial Protection Bureau) (Consumer Financial Protection Bureau) | money,debt,credit
+survival | Do not sand, drill or sweep suspected asbestos, call a professional | Learn about Asbestos (U.S. Environmental Protection Agency) | home-safety,health,environment
+mind | Expecting side effects can make you feel them | Nocebo | health,expectations,biases
+world | Fukushima's plant was designed for waves smaller than the one that came | Fukushima nuclear accident | disasters,energy
+life | For every decision, name who does it, who signs off and who is told | Responsibility assignment matrix | career,management,teamwork
+survival | If you drink from a private well, test it at least once a year | Private Drinking Water Wells (U.S. Environmental Protection Agency) | home-safety,water,health
+mind | We judge changes by their proportion, not their absolute size | Weber-Fechner law | perception,money,decision-making
+world | The first fully synthetic plastic was invented to replace shellac | Bakelite | technology,history
+life | Talk to people one by one before the meeting where you decide | Nemawashi | career,influence,communication
+survival | Thaw a turkey fully before deep frying, and fry it outdoors | Turkey Fryer Safety (National Fire Protection Association) | fire,food-safety,holiday
+mind | Knowing what is best does not mean you will do it | Akrasia | willpower,philosophy,habits
+world | Two rational suspects can both end up worse off than if they trusted each other | Prisoner's dilemma | economics,game-theory
+life | Every hard conversation is really three: what happened, feelings and identity | Difficult Conversations: How to Discuss What Matters Most (Douglas Stone, Bruce Patton and Sheila Heen) | communication,conflict,relationships
+survival | In humid heat, sweat cannot cool you, so danger starts at lower temperatures | Wet-bulb temperature | heat,weather,health
+mind | When short on sleep, you stop noticing how impaired you are | The cumulative cost of additional wakefulness: Dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation (Hans P. A. Van Dongen et al.) | sleep,self-knowledge,health
+world | We count sixty minutes in an hour because ancient Babylon used base sixty | Sexagesimal | math,history
+life | Zero percent deals may charge back interest if you miss the last dollar | What is deferred interest? (Consumer Financial Protection Bureau) (Consumer Financial Protection Bureau) | money,credit,debt
+survival | In a crisis, assign one person to watch the big picture | Eastern Air Lines Flight 401 | teamwork,aviation,emergency-response

@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w49-learn-from-mistakes",
+ "title": "Learn from your mistakes without the self-blame",
+ "summary": "For anyone who replays errors and beats themselves up. Six steps cover why it made sense, guilt versus shame, a blameless timeline, fixing the system, checklists and a weekly review.",
+ "topic": "mind",
+ "publishedAt": "2026-12-05",
+ "steps": [
+  {
+   "topic": "mind",
+   "tags": [
+    "mistakes",
+    "learning",
+    "psychology"
+   ],
+   "title": "Ask why it made sense at the time, not who is to blame",
+   "body": "After an error, the useful question is not who failed but why the choice looked reasonable then. People act on what they can see, know and feel in the moment. If your past self seemed careless, look for the missing information, the time pressure or the unclear signal. Blame ends the inquiry. Curiosity keeps it going.",
+   "deeper": "Safety researcher Sidney Dekker argues that people do things that make sense to them given their goals, attention and knowledge at that moment. Hindsight shows you the outcome, and that distorts how obvious the warning signs seem. Asking why it made sense moves you from judging to explaining, and only an explanation can be used to prevent a repeat.\n\nSay you sent a report with a wrong figure. Judging says you were sloppy. Explaining finds that you copied from a spreadsheet that had two similar tabs, you were finishing at 6 pm, and nothing flagged which tab was current.\n\nPick one recent mistake and write two lines: what I could see then, and what I could not. Stop when you have facts, not verdicts.",
+   "source": {
+    "kind": "book",
+    "title": "The Field Guide to Understanding Human Error",
+    "author": "Sidney Dekker"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-001"
+  },
+  {
+   "topic": "mind",
+   "tags": [
+    "emotions",
+    "psychology",
+    "mistakes"
+   ],
+   "title": "Guilt about an act helps you fix it, shame about yourself does not",
+   "body": "Two feelings can follow a mistake. Guilt says I did something bad. Shame says I am bad. Research by June Tangney found that guilt tends to push people toward repair and apology, while shame tends to push them toward hiding, defensiveness or blaming others. Keeping the feeling about the act, not about your worth, makes you more useful to yourself.",
+   "deeper": "Tangney and colleagues studied these emotions across many people and found that shame-proneness is linked to withdrawing and to anger at others, while guilt-proneness is linked to taking responsibility. The difference is the target: a specific behaviour you can change, or a whole self you cannot swap out.\n\nIf you snap at a colleague, the shame version is I am a terrible person. The guilt version is I spoke harshly in that meeting and it hurt them. Only the second sentence points to something you can do, such as apologising and asking what they needed.\n\nRewrite your inner sentence the next time a mistake stings, so it starts with I did, not I am. Then name one repair action.",
+   "source": {
+    "kind": "book",
+    "title": "Shame and Guilt",
+    "author": "June Price Tangney and Rhonda L. Dearing"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-002"
+  },
+  {
+   "topic": "mind",
+   "tags": [
+    "mistakes",
+    "reflection",
+    "problem-solving"
+   ],
+   "title": "Write a blameless timeline of what happened",
+   "body": "Once the sting fades, write the event as a plain sequence: what happened, in order, with times if you have them. Describe actions and conditions, not character. Software teams call this a blameless postmortem. A timeline gets you out of replaying the moment in your head and gives you facts you can examine.",
+   "deeper": "Google's site reliability engineering guidance describes blameless postmortems as focusing on contributing causes without pointing fingers at people, on the view that individuals acted with good intent on the information they had. Writing the sequence down also breaks the loop of rumination, because the event becomes an object on the page rather than a feeling.\n\nSuppose you missed a flight. Timeline: alarm set for 5:00, phone on silent so it did not ring, left at 6:10, traffic on the ring road, check-in closed at 7:05. No adjectives. The phone setting and the departure margin now stand out as things you can change.\n\nTake the mistake you picked earlier and write five to eight lines, each starting with a time or the word then. Ban words like stupid, lazy and careless.",
+   "source": {
+    "kind": "book",
+    "title": "Site Reliability Engineering: How Google Runs Production Systems, chapter on postmortem culture",
+    "author": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-003"
+  },
+  {
+   "topic": "mind",
+   "tags": [
+    "systems",
+    "mistakes",
+    "mental-models"
+   ],
+   "title": "Look for the gaps in the system, not only the slip",
+   "body": "Most errors need several things to line up. James Reason pictured safeguards as slices of Swiss cheese: each has holes, and harm happens only when the holes align. So when you slip, ask which defence was missing or weak, such as a check, a reminder or a spare minute. You usually cannot be perfect, but you can add a slice.",
+   "deeper": "Reason distinguished active failures, the slips people make at the sharp end, from latent conditions built into the setup, such as poor labelling, time pressure or missing checks. Punishing the slip leaves the latent conditions in place, so the next person falls into the same hole. Fixing a condition protects everyone, including you on a bad day.\n\nIf you took the wrong medication from a shelf, the slip is the grab. The latent conditions might be two look-alike boxes stored side by side. Moving them apart is a stronger fix than promising to look harder.\n\nFrom your timeline, circle one condition that made the error easy and change it this week: move an item, add a reminder or build in a buffer.",
+   "source": {
+    "kind": "paper",
+    "title": "Human error: models and management",
+    "author": "James Reason"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-004"
+  },
+  {
+   "topic": "mind",
+   "tags": [
+    "habits",
+    "mistakes",
+    "planning"
+   ],
+   "title": "Turn a repeated mistake into one line on a checklist",
+   "body": "Good intentions fade, so give the lesson a home. If a mistake is the kind that comes back, put one clear line on a short checklist you actually use at the moment it matters. Atul Gawande describes how simple checklists help skilled people avoid errors that come from forgetting, not from lack of skill.",
+   "deeper": "In The Checklist Manifesto, Gawande explains that in complex work, experts fail not from ignorance but from missing steps under pressure. A short list offloads memory and makes the omission visible. Good lists are brief and written for a specific pause point, so they take seconds, not minutes.\n\nSay you keep sending emails without the attachment. Your checklist is one line on a sticky note by your screen, or a habit: before pressing send, read the attachment line aloud. It does not accuse you of anything. It simply makes the right step the easy one.\n\nWrite the one-line check for your mistake, and place it where you will see it at the exact moment the error happens.",
+   "source": {
+    "kind": "book",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-005"
+  },
+  {
+   "topic": "mind",
+   "tags": [
+    "reflection",
+    "learning",
+    "mistakes"
+   ],
+   "title": "Close each week with four after-action questions",
+   "body": "Make learning from mistakes a routine, not a reaction. The after-action review, used by the US Army, asks four questions: what did we expect to happen, what actually happened, why was there a difference, and what will we do next time. Ten minutes a week keeps errors small and the tone neutral.",
+   "deeper": "The after-action review compares intention with result and looks for causes, without grading anyone. Doing it regularly, including after things that went well, takes the charge out of it, so reviewing a mistake feels like ordinary maintenance. It also catches small errors before they grow.\n\nOn Friday, take one event from your week. Expected: finish the draft by Thursday. Happened: finished Friday morning. Why: two meetings ate the writing block. Next time: protect one block and decline one meeting.\n\nPut a ten-minute slot in your calendar this week, write the four questions on a card, and answer them for one thing that went differently from plan.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "After-action review",
+    "url": "https://en.wikipedia.org/wiki/After-action_review"
+   },
+   "id": "j-2026-w49-learn-from-mistakes-006"
+  }
+ ]
+}

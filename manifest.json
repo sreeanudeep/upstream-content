@@ -80,6 +80,14 @@
    "bytes": 250203,
    "sha256": "27a7a1044a724d009b3a5f818c8859186901bbccc335e58d10c71f17628408fd",
    "publishedAt": "2026-11-28"
+  },
+  {
+   "id": "2026-w49",
+   "path": "packs/2026-w49.json",
+   "count": 200,
+   "bytes": 247555,
+   "sha256": "16db5e8f0ff6b7d182997160c387c94fca83f9e4e596a169048043beb7e15495",
+   "publishedAt": "2026-12-05"
   }
  ],
  "journeys": [
@@ -181,6 +189,15 @@
    "bytes": 9750,
    "sha256": "241e032b8c81a33b98645875ab758fb2d3cbb95e4c2850a18b2af366cf1f228c",
    "publishedAt": "2026-11-28"
+  },
+  {
+   "id": "j-2026-w49-learn-from-mistakes",
+   "path": "journeys/j-2026-w49-learn-from-mistakes.json",
+   "title": "Learn from your mistakes without the self-blame",
+   "steps": 6,
+   "bytes": 8834,
+   "sha256": "f7e94d0fb4f84d3b0690d8c69958df737175af43ef56d8678f721031045755ae",
+   "publishedAt": "2026-12-05"
   }
  ]
 }

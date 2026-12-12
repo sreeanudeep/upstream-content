@@ -88,6 +88,14 @@
    "bytes": 247555,
    "sha256": "16db5e8f0ff6b7d182997160c387c94fca83f9e4e596a169048043beb7e15495",
    "publishedAt": "2026-12-05"
+  },
+  {
+   "id": "2026-w50",
+   "path": "packs/2026-w50.json",
+   "count": 200,
+   "bytes": 251948,
+   "sha256": "2e0517ff7af2e9eee094124fb9494928d12fdabb06b1b36864d58a2ac8e84543",
+   "publishedAt": "2026-12-12"
   }
  ],
  "journeys": [
@@ -198,6 +206,15 @@
    "bytes": 8834,
    "sha256": "f7e94d0fb4f84d3b0690d8c69958df737175af43ef56d8678f721031045755ae",
    "publishedAt": "2026-12-05"
+  },
+  {
+   "id": "j-2026-w50-start-strength-training",
+   "path": "journeys/j-2026-w50-start-strength-training.json",
+   "title": "Start strength training from zero, safely",
+   "steps": 6,
+   "bytes": 9871,
+   "sha256": "8df509a5df7e73eb06a3ac541afca71e581a7e1b62d744112f28c1ce786740b8",
+   "publishedAt": "2026-12-12"
   }
  ]
 }

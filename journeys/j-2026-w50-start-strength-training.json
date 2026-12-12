@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w50-start-strength-training",
+ "title": "Start strength training from zero, safely",
+ "summary": "For adults who have never lifted. Six steps cover a readiness check, a few core movements, starting light, soreness versus pain, gradual progress and a rest and logging routine.",
+ "topic": "life",
+ "publishedAt": "2026-12-12",
+ "steps": [
+  {
+   "id": "j-2026-w50-start-strength-training-001",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise",
+    "health"
+   ],
+   "title": "Screen yourself before your first session, then ask a professional if unsure",
+   "body": "Before starting strength work from zero, answer a short readiness questionnaire. A yes to questions about chest pain, dizziness or a known heart or joint condition means you should talk to a doctor first.",
+   "deeper": "Readiness screens exist because most people can start gentle exercise safely, while a small group needs advice first. The PAR-Q+ is a questionnaire built for this: it asks about heart conditions, chest pain, dizziness, bone or joint problems and medicines, and routes you to a clearance step only if something flags. It is not a test of fitness, only a filter for risk.\n\nExample: someone who is 50, has not trained in years, and takes blood pressure medicine answers yes to one question. That does not mean never lift. It means a short conversation with their doctor or a qualified exercise professional, who may simply say go ahead and start light.\n\nApply it today: search for the PAR-Q+ online, answer it honestly in five minutes, and write down the result. If anything flags, book the call before buying any equipment. Stop any session and seek care for chest pain, fainting or severe breathlessness.",
+   "source": {
+    "kind": "paper",
+    "title": "Evidence-based risk assessment and recommendations for physical activity clearance (Darren E. R. Warburton and colleagues)",
+    "author": "Darren E. R. Warburton and colleagues"
+   }
+  },
+  {
+   "id": "j-2026-w50-start-strength-training-002",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise",
+    "health"
+   ],
+   "title": "Cover every major muscle group with a handful of simple movements",
+   "body": "You do not need a long menu of exercises. Official guidance asks for work on the legs, hips, back, chest, shoulders, arms and abdomen, and a squat, a push, a pull and a hip hinge between them reach most of it.",
+   "deeper": "Public health guidance for adults describes muscle-strengthening activity as work that involves all the major muscle groups, listed as legs, hips, back, abdomen, chest, shoulders and arms. Compound movements, which use several joints at once, make that practical: a squat trains legs and hips, a push-up trains chest, shoulders and arms, a row trains the back, and a hip hinge trains hips and back.\n\nExample: a first session could be a chair squat, an incline push-up against a counter, a row with a backpack or resistance band, a hip hinge with a broomstick along your spine, and a plank. Five movements, no gym, and every group on the list is touched.\n\nApply it today: write those five movements on a card and try each for a few slow reps using only body weight. Notice which feels hardest, and note it without judging. Learning the pattern in person from a coach or a video you trust beats guessing alone.",
+   "source": {
+    "kind": "organization",
+    "title": "Physical Activity Basics: Adult Activity (Centers for Disease Control and Prevention)",
+    "author": "Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"
+   }
+  },
+  {
+   "id": "j-2026-w50-start-strength-training-003",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise"
+   ],
+   "title": "Start lighter than your ego wants and stop with reps left in the tank",
+   "body": "For your first weeks, pick a weight you could lift several more times than you actually do. Ending each set with two or three clean reps still available is called reps in reserve, and it keeps form good and injury risk low.",
+   "deeper": "Reps in reserve is a simple effort scale: after a set, ask how many more good reps you could have done. Researchers studying resistance training built a scale around it because it is easy for beginners to use without equipment. Newcomers tend to misjudge effort, so early on err toward stopping early; the habit and movement pattern matter more than the load.\n\nExample: you do a goblet squat with a backpack for ten reps. If you could clearly have done five more, add a little weight next time. If the last rep slowed and your knees caved in, the load was too heavy for now and you should reduce it.\n\nApply it today: do two sets of each of your five movements, and after each set rate it as many reps left. Aim for two to four left. Write the number down beside the weight, because that note is what lets you make a sensible change next session.",
+   "source": {
+    "kind": "paper",
+    "title": "Novel Resistance Training-Specific Rating of Perceived Exertion Scale Measuring Repetitions in Reserve (Michael C. Zourdos and colleagues)",
+    "author": "Michael C. Zourdos and colleagues"
+   }
+  },
+  {
+   "id": "j-2026-w50-start-strength-training-004",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise",
+    "health"
+   ],
+   "title": "Expect soreness a day or two later, but treat sharp pain as a stop sign",
+   "body": "Aching muscles after your first sessions are normal and fade. Sharp, sudden or joint pain during a lift, or pain that keeps getting worse, is different: stop the movement and get it checked if it does not settle.",
+   "deeper": "Delayed onset muscle soreness is the dull ache that appears after unfamiliar exercise, usually a day or two afterward, and is linked most with movements where the muscle lengthens under load, such as lowering into a squat. It tends to shrink as the body adapts to the same work, which is why the first session is often the worst.\n\nExample: after your first leg day, stairs feel awkward on day two. That is typical and eases with light movement. Compare that with a sudden sharp pain in the knee on the way down mid-set, or pain that is still there a week later. That pattern is a reason to stop and see a clinician.\n\nApply it today: choose your rule in advance. Dull and symmetrical muscle ache means carry on gently; sharp, one-sided, joint-centred or worsening pain means stop. Also seek urgent care if extreme soreness comes with very dark urine or marked swelling.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Delayed onset muscle soreness",
+    "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+   }
+  },
+  {
+   "id": "j-2026-w50-start-strength-training-005",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise",
+    "habits"
+   ],
+   "title": "Add reps first, then weight, once a set feels comfortably easy",
+   "body": "Progress in small steps: keep the weight until you can reach the top of your rep range with good form, then add a small amount and drop back to the bottom. Progressing like this is gradual, which is the point.",
+   "deeper": "Strength grows when the demand rises a little above what the body is used to, then is repeated until it feels normal. Position statements from the American College of Sports Medicine describe progressive overload for beginners as increasing load gradually when a person can complete the current work, using modest increments rather than large jumps.\n\nExample: your target is eight to twelve squats with a loaded backpack. This week you manage nine, ten, ten. Next time you aim for eleven or twelve. Once you hit twelve on every set with reps left in reserve, add a small book or bottle of water to the pack and start again near eight.\n\nApply it today: pick one exercise and write its rep range and the date you will next try to move up. Change only one thing at a time, either reps or weight, so you can tell what worked and spot a step that was too big.",
+   "source": {
+    "kind": "paper",
+    "title": "Progression Models in Resistance Training for Healthy Adults (American College of Sports Medicine position stand)",
+    "author": "Nicholas A. Ratamess and colleagues"
+   }
+  },
+  {
+   "id": "j-2026-w50-start-strength-training-006",
+   "topic": "life",
+   "tags": [
+    "fitness",
+    "exercise",
+    "habits"
+   ],
+   "title": "Leave rest days between sessions and keep a simple training log",
+   "body": "Two or three short full-body sessions a week, with a rest day between them, fits a beginner well. Write down what you did each time, so next week is a decision rather than a guess.",
+   "deeper": "Muscles adapt during recovery, not during the set itself, so rest is part of the programme. Reviews of resistance training for beginners describe low training frequency with rest between sessions for the same muscles, then building up as tolerance improves. A log makes the earlier steps work together: your readiness, your five movements, reps in reserve and your planned progression all live in one place.\n\nExample: Monday and Thursday full-body sessions of five movements, two sets each, about thirty minutes. After each, you jot weight, reps and a one-word note such as easy or tight knee. After four weeks you can see real change, even if the mirror has not caught up.\n\nApply it today: put two sessions in your calendar this week with a rest day between, and set up a note on your phone or a paper card for logging. After four weeks, review it and decide whether to add a set or a movement. A coach for one session can check your form.",
+   "source": {
+    "kind": "paper",
+    "title": "Fundamentals of Resistance Training: Progression and Exercise Prescription (William J. Kraemer and Nicholas A. Ratamess)",
+    "author": "William J. Kraemer and Nicholas A. Ratamess"
+   }
+  }
+ ]
+}

@@ -96,6 +96,14 @@
    "bytes": 251948,
    "sha256": "2e0517ff7af2e9eee094124fb9494928d12fdabb06b1b36864d58a2ac8e84543",
    "publishedAt": "2026-12-12"
+  },
+  {
+   "id": "2026-w51",
+   "path": "packs/2026-w51.json",
+   "count": 200,
+   "bytes": 251797,
+   "sha256": "8ff181e71a67812d479571421637a741aba640849e4536711bb7e59032228164",
+   "publishedAt": "2026-12-19"
   }
  ],
  "journeys": [
@@ -215,6 +223,15 @@
    "bytes": 9871,
    "sha256": "8df509a5df7e73eb06a3ac541afca71e581a7e1b62d744112f28c1ce786740b8",
    "publishedAt": "2026-12-12"
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety",
+   "path": "journeys/j-2026-w51-extreme-heat-safety.json",
+   "title": "Stay safe in extreme heat",
+   "steps": 6,
+   "bytes": 9323,
+   "sha256": "89d8dfc47ee15d59fbeb1e0a7ccfe168dbd3f00e620f02ed14eac4422fcdc1fa",
+   "publishedAt": "2026-12-19"
   }
  ]
 }

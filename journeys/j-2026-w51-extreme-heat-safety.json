@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w51-extreme-heat-safety",
+ "title": "Stay safe in extreme heat",
+ "summary": "For anyone facing hot weather. Six steps cover how the body overheats, spotting heat stroke, cooling a victim, checking on vulnerable people, daily prevention and a household heat plan.",
+ "topic": "survival",
+ "publishedAt": "2026-12-19",
+ "steps": [
+  {
+   "id": "j-2026-w51-extreme-heat-safety-001",
+   "topic": "survival",
+   "tags": [
+    "heat",
+    "body",
+    "prevention"
+   ],
+   "title": "Know how your body overheats before the heat arrives",
+   "body": "Your body cools itself mainly by sweating. In high heat and humidity, sweat evaporates poorly, body temperature climbs, and heat illness can follow if you keep going.",
+   "deeper": "Normally the body sheds heat through the skin, and sweat cooling the skin is the main tool. That system struggles when the air is very hot, when humidity is high so sweat cannot evaporate, or when you are working hard, dehydrated or wearing heavy clothing. Then core temperature keeps rising, and the illnesses range from cramps and heat exhaustion to heat stroke, which is a medical emergency.\n\nExample: a person doing yard work on a humid afternoon feels fine, keeps going, and an hour later is dizzy and nauseated. Nothing dramatic changed. Their body simply could not shed heat as fast as work and weather added it.\n\nApply it today: look up your local heat forecast and note which days are risky. Decide now that dizziness, nausea or headache in the heat means stop, move somewhere cool and rest. Hands-on first aid training, such as a Red Cross course, teaches you to recognize these signs in others.",
+   "source": {
+    "kind": "organization",
+    "title": "World Health Organization, Heat and Health fact sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health"
+   }
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety-002",
+   "topic": "survival",
+   "tags": [
+    "heat",
+    "first-aid",
+    "emergency"
+   ],
+   "title": "Tell heat exhaustion from heat stroke and call emergency services",
+   "body": "If someone in the heat is confused, passes out or has very hot skin, call emergency services at once. That is heat stroke, and it can be fatal without fast care.",
+   "deeper": "Heat exhaustion usually shows as heavy sweating, cold pale clammy skin, a fast weak pulse, nausea, muscle cramps, tiredness, dizziness, headache or fainting. Heat stroke is different and far more dangerous: body temperature of 103 F or higher, hot red dry or damp skin, a fast strong pulse, confusion and possibly loss of consciousness. Confusion is the key warning sign that the brain is affected.\n\nExample: a hiker complains of a headache and then starts slurring words and acting oddly. Do not wait to see whether rest helps. Call emergency services first, then begin cooling while you wait for them to arrive.\n\nApply it today: save your local emergency number and read the CDC list of heat illness symptoms once. If you are unsure which condition you are seeing, treat it as heat stroke. A hands-on first aid class lets you practice these decisions before they are real.",
+   "source": {
+    "kind": "organization",
+    "title": "Centers for Disease Control and Prevention, Heat and Health",
+    "url": "https://www.cdc.gov/heat-health/"
+   }
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety-003",
+   "topic": "survival",
+   "tags": [
+    "first-aid",
+    "heat",
+    "emergency"
+   ],
+   "title": "Cool a heat stroke victim fast while help is on the way",
+   "body": "After calling emergency services, move the person to a cool place and cool them quickly with cold wet cloths, a cool bath or ice packs on the neck, armpits and groin.",
+   "deeper": "Cooling cannot wait for the ambulance. Move the person into shade or an air conditioned space, remove extra clothing, and lower their temperature with cool or cold water: wet cloths, a cool bath or shower, or ice packs at the neck, armpits and groin where large blood vessels run close to the skin. Keep watching them until responders take over. Do not give fluids to someone who is confused or unconscious, because they may choke.\n\nExample: a worker collapses on a hot roof and is now confused. A colleague calls for help, helps carry them into shade, loosens clothing and keeps wet cloths on their neck and underarms until paramedics arrive.\n\nApply it today: learn this order of steps: call emergency services, move to cool, cool the body, monitor. Practice it with others in a hands-on first aid course, where instructors can correct your technique.",
+   "source": {
+    "kind": "organization",
+    "title": "Centers for Disease Control and Prevention, Heat and Health",
+    "url": "https://www.cdc.gov/heat-health/"
+   }
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety-004",
+   "topic": "survival",
+   "tags": [
+    "heat",
+    "community",
+    "safety"
+   ],
+   "title": "Check on people who struggle most in the heat",
+   "body": "Older adults, infants, young children, people with chronic illness and those without cooling are most at risk. Check on them during hot spells, and never leave anyone in a parked car.",
+   "deeper": "Heat harms some people far more than others. Older adults, infants and young children, people with chronic medical conditions, people who work or exercise outdoors, and people without air conditioning or stable housing face higher risk. Check on neighbors and relatives during hot spells, ideally in person or by phone more than once a day. A parked car heats up quickly even on a mild day, so never leave a child, an adult who needs care or a pet inside, even briefly with windows cracked.\n\nExample: an older neighbor lives alone in a top floor flat with no fan. A short visit shows she has not been drinking and feels faint, and you help her to a cooler place before it worsens.\n\nApply it today: list two people to check on during the next heat wave. Look in the back seat every time you leave your car. Consider a hands-on first aid and CPR course so you can act if someone does collapse.",
+   "source": {
+    "kind": "organization",
+    "title": "American Red Cross, Heat Wave Safety",
+    "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/heat-wave-safety.html"
+   }
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety-005",
+   "topic": "survival",
+   "tags": [
+    "hydration",
+    "heat",
+    "prevention"
+   ],
+   "title": "Plan your day around heat with water, timing and light clothing",
+   "body": "Drink fluids regularly, do hard work in the cooler morning or evening, take breaks in shade or air conditioning, and wear loose, lightweight, light colored clothing.",
+   "deeper": "Prevention is simpler than treatment. Drink water regularly rather than waiting for thirst, schedule strenuous work or exercise for the cooler parts of the day, and rest often in shade or air conditioning. Wear loose, lightweight, light colored clothing and a hat, and use sunscreen because sunburn reduces the skin's ability to cool. Avoid alcohol and heavily sugary drinks, which can add to dehydration. If you have a medical condition or take medicines, ask a clinician how heat affects you.\n\nExample: a runner moves a midday session to early morning, carries water, and wears a light shirt. The same workout becomes much less risky without changing the plan.\n\nApply it today: put a water bottle where you will see it, move one hot task to the morning, and set a reminder to take breaks. Pair this habit with hands-on first aid training so you can respond if prevention fails.",
+   "source": {
+    "kind": "organization",
+    "title": "Centers for Disease Control and Prevention, Heat and Health",
+    "url": "https://www.cdc.gov/heat-health/"
+   }
+  },
+  {
+   "id": "j-2026-w51-extreme-heat-safety-006",
+   "topic": "survival",
+   "tags": [
+    "heat",
+    "preparedness",
+    "first-aid"
+   ],
+   "title": "Build a household heat plan and train for hands-on first aid",
+   "body": "Before the next heat wave, find a cool place to go, stock water, agree who checks on whom, and take a hands-on first aid course to practice cooling and calling for help.",
+   "deeper": "A plan turns good intentions into action. Decide where you will go if your home gets too hot, such as a library, a cooling center or a friend's air conditioned home. Keep water on hand, know the signs of heat illness, save the emergency number, and agree with family or neighbors who will check on whom. Make sure everyone in the household knows that confusion or fainting in the heat means calling emergency services first.\n\nExample: a family writes a one page plan on the fridge listing the nearest cool space, two neighbors to check on, the emergency number and the cooling steps. When the next hot week comes, nobody has to improvise.\n\nApply it today: write your plan in ten minutes and share it. Then book a hands-on first aid course with the Red Cross or the American Heart Association, where trained instructors let you practice cooling, recovery positions and CPR on manikins.",
+   "source": {
+    "kind": "organization",
+    "title": "American Red Cross, Heat Wave Safety",
+    "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/heat-wave-safety.html"
+   }
+  }
+ ]
+}

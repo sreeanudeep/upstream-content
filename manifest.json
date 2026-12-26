@@ -104,6 +104,14 @@
    "bytes": 251797,
    "sha256": "8ff181e71a67812d479571421637a741aba640849e4536711bb7e59032228164",
    "publishedAt": "2026-12-19"
+  },
+  {
+   "id": "2026-w52",
+   "path": "packs/2026-w52.json",
+   "count": 200,
+   "bytes": 272033,
+   "sha256": "56c03e6b3de0d4c4cc7791491b5c241d8d82e0a43a97f00b95745922e38448c7",
+   "publishedAt": "2026-12-26"
   }
  ],
  "journeys": [
@@ -232,6 +240,15 @@
    "bytes": 9323,
    "sha256": "89d8dfc47ee15d59fbeb1e0a7ccfe168dbd3f00e620f02ed14eac4422fcdc1fa",
    "publishedAt": "2026-12-19"
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history",
+   "path": "journeys/j-2026-w52-think-clearly-history.json",
+   "title": "Think clearly about history: sources, causes, hindsight",
+   "steps": 6,
+   "bytes": 9969,
+   "sha256": "216a4458810542b442239e840871e6427f254c6511c9d35fea2311e291b20d1c",
+   "publishedAt": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,111 @@
+{
+ "id": "j-2026-w52-think-clearly-history",
+ "title": "Think clearly about history: sources, causes, hindsight",
+ "summary": "For readers who want to read history critically: six steps on judging sources, silences in the record, presentism, multiple causes, hindsight bias and a five-question check.",
+ "topic": "world",
+ "publishedAt": "2026-12-26",
+ "steps": [
+  {
+   "id": "j-2026-w52-think-clearly-history-001",
+   "topic": "world",
+   "tags": [
+    "history",
+    "thinking",
+    "sources"
+   ],
+   "title": "Ask who wrote it, when and why before you believe a source",
+   "body": "Every historical source was made by someone, at some moment, for some reason. A diary, a tax record and a king's speech each answer different questions. Before asking what a source says, ask who made it, how close they were to events, and what they wanted the reader to do.",
+   "deeper": "Why it works: Historians call this source criticism. A source is evidence about the person who produced it first, and about the event second. Authors who were present, who wrote soon after, and who had no stake in the outcome are usually more reliable, though none is perfect. Knowing the purpose tells you which details were likely stressed and which were left out.\n\nExample: A government report on a battle and a soldier's letter home may disagree. The report was written to justify decisions to superiors. The letter was written to reassure a family. Neither is a lie by default, but each shapes the story for its reader, and you can only weigh them once you know that.\n\nApply it today: Pick one claim about the past that you read this week, in an article or a post, and find what it rests on. Write down who first said it, how long after the event, and what that person gained from saying it. If you cannot find the original, note that as a finding.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Source criticism",
+    "author": "https://en.wikipedia.org/wiki/Source_criticism"
+   }
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history-002",
+   "topic": "world",
+   "tags": [
+    "history",
+    "evidence",
+    "thinking"
+   ],
+   "title": "No record of an event is not proof that it did not happen",
+   "body": "The past reaches us through what someone chose to write down and what survived. Poor people, enslaved people and the defeated left fewer records, and some events were erased on purpose. Silence in the archive can mean absence, but it can also mean that someone's story was never kept.",
+   "deeper": "Why it works: The historian Michel-Rolph Trouillot argued that silences enter history at several stages: when facts are recorded, when records are stored, when stories are told, and when they are ranked as important. Each stage filters. So the sources you can see are a sample shaped by power, literacy and luck, not a fair map of what happened.\n\nExample: Trouillot's book discusses the Haitian Revolution, where enslaved people overthrew colonial rule. He argues that many people in Europe and the Americas at the time could not imagine it, and that this disbelief shaped what was written and what was left out afterward. The revolution happened; the gap was in the telling.\n\nApply it today: Take a history you know well, such as your town, your school or your country in one decade. Ask whose voices fill the sources you have read and whose are missing. Then look up one account written by someone from the missing group and compare it with what you thought you knew.",
+   "source": {
+    "kind": "book",
+    "title": "Silencing the Past: Power and the Production of History",
+    "author": "Michel-Rolph Trouillot"
+   }
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history-003",
+   "topic": "world",
+   "tags": [
+    "history",
+    "thinking",
+    "bias"
+   ],
+   "title": "Judge the past by what people could know then, not what you know now",
+   "body": "Presentism is reading the past through today's standards and knowledge. It makes earlier people look foolish or wicked for not seeing what we see. Good history asks what choices looked like from inside their world, then judges separately if you wish.",
+   "deeper": "Why it works: People in the past did not have our facts, our tools or our categories. When you judge them with those, you stop learning from them, because every error looks like stupidity instead of a reasonable response to what they had. Understanding comes first; moral judgment can follow, and often gets sharper for it.\n\nExample: The Hereford Mappa Mundi, a medieval map, puts Jerusalem near the centre and is poor for navigation. Calling it bad geography misses its purpose. It was built to show a Christian view of the world and its history, not to guide a traveller from one town to the next.\n\nApply it today: Next time you catch yourself thinking people in some earlier era were stupid, stop and write one sentence: what did they know, what did they want, and what choices did they have? If you cannot answer, you have found what to read next.",
+   "source": {
+    "kind": "wikipedia",
+    "title": "Presentism (historical analysis)",
+    "author": "https://en.wikipedia.org/wiki/Presentism_(historical_analysis)"
+   }
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history-004",
+   "topic": "world",
+   "tags": [
+    "history",
+    "causation",
+    "thinking"
+   ],
+   "title": "Big events rarely have one cause, so separate triggers from conditions",
+   "body": "A single cause makes a tidy story, and history is seldom tidy. Most big events need long-standing conditions plus a spark. The spark gets named in textbooks, but without the conditions it would have fizzled. Ask both what lit the fire and why the room was full of fuel.",
+   "deeper": "Why it works: Naming one cause feels satisfying and is easy to remember. But complex events involve many actors making choices under pressure, and removing any one factor may or may not have changed the result. Separating a trigger, the immediate event, from conditions, the deeper setup, keeps you from blaming or crediting only the last thing that happened.\n\nExample: In June 1914 Archduke Franz Ferdinand was assassinated in Sarajevo, and within weeks Europe was at war. Christopher Clark's book argues that leaders in several capitals made decisions that led there, rather than one government alone planning it. The shooting was the trigger; the setup was shared among many.\n\nApply it today: Choose one event you often hear explained with a single cause. List the trigger, then at least three conditions that had to be in place. Notice which ones the one-line version leaves out, and how the story changes when you add them.",
+   "source": {
+    "kind": "book",
+    "title": "The Sleepwalkers: How Europe Went to War in 1914",
+    "author": "Christopher Clark"
+   }
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history-005",
+   "topic": "world",
+   "tags": [
+    "history",
+    "hindsight-bias",
+    "thinking"
+   ],
+   "title": "Hindsight makes the past look more predictable than it was",
+   "body": "Once you know how something ended, it feels like it was bound to happen. Experiments show that knowing the outcome makes people rate it as more likely than those who do not know it. So the past looks like a clear road when those living it faced a fog.",
+   "deeper": "Why it works: In 1975 the psychologist Baruch Fischhoff gave people an account of a real early nineteenth century war between the British and the Gurkhas. Groups told different outcomes each judged that outcome as more likely than groups told nothing. They also did not realise their view had shifted. Hindsight bias is hard to feel from the inside.\n\nExample: People today say the 2008 financial crisis was obvious. Yet for years before it, many informed people missed it or disagreed about it. If it had been plain, the warnings would have been loud and acted on. Treating it as obvious erases the uncertainty that decision makers actually faced.\n\nApply it today: Before reading about a past event, write down what you think the odds of each outcome were using only what people knew at the time. Or pick a decision you made last year and write what you knew then, before judging it by how it turned out.",
+   "source": {
+    "kind": "paper",
+    "title": "Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty",
+    "author": "Baruch Fischhoff"
+   }
+  },
+  {
+   "id": "j-2026-w52-think-clearly-history-006",
+   "topic": "world",
+   "tags": [
+    "history",
+    "critical-thinking",
+    "habits"
+   ],
+   "title": "Check any historical claim with five questions before you share it",
+   "body": "Put the course into one routine. Who made this and why, what else says the same, who is missing, what was the cause beyond the headline, and what did people know then? Five questions take two minutes and stop most confident, shareable mistakes about the past.",
+   "deeper": "Why it works: Experienced historians do not know every fact. They read with habits: checking the source, comparing accounts, and placing the text in its time. Stanford researcher Sam Wineburg has studied this and found that these habits, not memorised facts, set apart careful readers of the past. Habits can be taught, and you can start with one.\n\nExample: A post claims that a famous leader said a dramatic line in a famous speech. Asking who first recorded the line, how long after, and whether any independent account agrees often shows that the quote appears much later than the event. That does not prove he never said it; it tells you how much weight it can bear.\n\nApply it today: Choose one historical claim from your feed and run the five questions on it, in writing. Share it only if it survives, or share it with a note about what is uncertain. Keep the five questions in your phone and reuse them next week.",
+   "source": {
+    "kind": "book",
+    "title": "Why Learn History (When It's Already on Your Phone)",
+    "author": "Sam Wineburg"
+   }
+  }
+ ]
+}
